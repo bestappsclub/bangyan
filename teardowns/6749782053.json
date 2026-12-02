@@ -59,6 +59,11 @@
       "en": "No backend needed; the core features can run on device."
     }
   },
+  "googlePlay": {
+    "id": "com.walkingbad.aurorame",
+    "source": "https://auroraforecast.me/",
+    "checked": "2026-12-02"
+  },
   "ads": {
     "evidence": null,
     "checked": null

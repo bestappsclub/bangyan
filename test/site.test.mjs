@@ -102,11 +102,13 @@ const goodTeardown = () => ({
   audience: { zh: '想让照片跳舞的人', en: 'People who want photos to dance' }, acquisition: ['TikTok'],
   smallTeam: { verdict: 'yes', why: 'on device' }, reviews: { quotes: ['Too expensive'] },
   sources: [{ label: 'App Store listing', url: 'https://apps.apple.com/app/id6761751034', date: '2026-11-23' }],
+  googlePlay: { id: 'com.example.dance', source: 'https://example.com/', checked: '2026-12-02' },
 });
 
 test('teardown validation and language pick', () => {
   assert.deepEqual(validateTeardown(goodTeardown()), []);
   assert.deepEqual(validateTeardown({ ...goodTeardown(), ours: { name: 'x' } }), ['ours.folder is required when ours is present']);
+  assert.deepEqual(validateTeardown({ ...goodTeardown(), googlePlay: { id: 'not a package', source: 'x', checked: '' } }), ['googlePlay.id must be a package id', 'googlePlay needs source URL and checked date']);
   const bad = { ...goodTeardown(), id: 'x', url: 'http://example.com', sources: [{ label: 'a' }], smallTeam: { verdict: 'perhaps' } };
   const errs = validateTeardown(bad);
   assert.equal(errs.length, 4, errs.join('; '));
@@ -158,7 +160,7 @@ async function seededStore(dir) {
   await collectDaily({ store, collector: createCollector(store, { fetchImpl: fakeApple([day7], (id) => counts(id, 1)) }), teardowns: ['6761751034'], log: () => {} });
   mkdirSync(join(dir, 'teardowns'), { recursive: true });
   writeFileSync(join(dir, 'teardowns', '6761751034.json'), JSON.stringify(goodTeardown()));
-  writeFileSync(join(dir, 'teardowns', '600600.json'), JSON.stringify({ ...goodTeardown(), id: '600600', url: 'https://apps.apple.com/app/id600600', name: 'Newcomer' }));
+  writeFileSync(join(dir, 'teardowns', '600600.json'), JSON.stringify({ ...goodTeardown(), id: '600600', url: 'https://apps.apple.com/app/id600600', name: 'Newcomer', googlePlay: undefined }));
   writeFileSync(join(dir, 'teardowns', 'schema.json'), '{}');
   return store;
 }
@@ -191,6 +193,16 @@ test('daily collect, static build and X draft (offline)', async () => {
   assert.match(html('charts.html'), /估算/);
   const td = html('teardowns/6761751034.html');
   assert.doesNotMatch(td, /class="ours/, 'public build has no private section');
+  assert.match(td, /<a class="btn store" href="https:\/\/apps\.apple\.com\/us\/app\/id6761751034"[^>]*>.*App Store 下载<\/a>/);
+  assert.match(td, /<a class="btn play" href="https:\/\/play\.google\.com\/store\/apps\/details\?id=com\.example\.dance"/);
+  assert.match(html('en/teardowns/6761751034.html'), /Get on the App Store/);
+  assert.doesNotMatch(html('teardowns/600600.html'), /btn play/, 'no Google Play button without the field');
+  for (const f of ['index.html', 'charts.html', 'rising.html', 'teardowns/index.html', 'teardowns/6761751034.html']) assert.match(html(f), /数据来自美区 App Store（iOS）/, f);
+  assert.match(html('en/charts.html'), /Data: US App Store \(iOS\)/);
+  assert.match(html('charts.html'), /class="aslink" href="https:\/\/apps\.apple\.com\/us\/app\/id100"/, 'App Store link on chart rows');
+  assert.match(rising, /class="aslink" href="https:\/\/apps\.apple\.com\/us\/app\/id600600"/, 'App Store link on rising rows');
+  assert.match(html('teardowns/index.html'), /class="cardlinks"><a class="aslink" href="https:\/\/apps\.apple\.com\/us\/app\/id6761751034"/);
+  for (const f of r.written.filter((x) => x.endsWith('.html'))) assert.doesNotMatch(html(f), /apps\.apple\.com[^"]*[?&](uo|at|ct|mt|pt)=/, `${f}: no tracking params`);
   assert.ok(!existsSync(join(out, 'lessons')), 'public build has no lesson pages');
   assert.match(td, /价格\/订阅\/付费墙/, 'review themes from the RSS cache');
   assert.match(html('en/teardowns/6761751034.html'), /People who want photos to dance/);

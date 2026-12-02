@@ -63,6 +63,11 @@
       "en": "No backend needed; the core features can run on device; competitors run cloud AI, which can move on device or to bring-your-own-key."
     }
   },
+  "googlePlay": {
+    "id": "interior.home.design.ai",
+    "source": "https://homeinterior.ai/",
+    "checked": "2026-12-02"
+  },
   "ads": {
     "evidence": null,
     "checked": null

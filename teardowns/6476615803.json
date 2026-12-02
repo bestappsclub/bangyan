@@ -30,6 +30,11 @@
       "en": "Needs a backend; the core features can run on device; competitors run cloud AI, which can move on device or to bring-your-own-key."
     }
   },
+  "googlePlay": {
+    "id": "com.stocks.news",
+    "source": "https://app.stocks.news",
+    "checked": "2026-12-02"
+  },
   "ads": {
     "evidence": null,
     "checked": null

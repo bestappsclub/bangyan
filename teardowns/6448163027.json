@@ -30,6 +30,11 @@
       "en": "Needs a backend."
     }
   },
+  "googlePlay": {
+    "id": "ltd.love8.couples.relationship",
+    "source": "https://www.love8.ltd/",
+    "checked": "2026-12-02"
+  },
   "ads": {
     "evidence": null,
     "checked": null

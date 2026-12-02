@@ -11,7 +11,7 @@ import { CHARTS, COUNTRIES } from './lib/core.mjs';
 import { openStore } from './lib/store.mjs';
 import { formatRange, shortNumber, DOWNLOADS_PER_RATING, GROSSING_CURVE } from './lib/estimate.mjs';
 import { INCUMBENT_RULES } from './lib/rising.mjs';
-import { tx } from './lib/teardown.mjs';
+import { tx, appStoreUrl, googlePlayUrl } from './lib/teardown.mjs';
 import { loadTeardowns, chartView, risingView, teardownView } from './lib/site.mjs';
 
 const ROOT = fileURLToPath(new URL('.', import.meta.url));
@@ -34,7 +34,7 @@ export const T = {
     ads: '广告证据（人工记录）', adsNone: '暂未记录。', unknown: '待补', unreviewed: '自动整理，未人工复核', reviewed: '已人工复核',
     recent: (n, d) => `最近 ${n} 条美区评论（${d}）`, lowShare: '1–2 星占比', avg: '平均', themes: '低分评论主题',
     model: { subscription: '订阅', 'one-time': '买断', iap: '内购', ads: '广告', free: '免费', mixed: '混合', unknown: '未知' },
-    viewAll: '看全部', topRising: '今天涨得最快', latestTd: '拆解', tdBadge: '有拆解', storeLink: 'App Store',
+    getApp: 'App Store 下载', gpSource: '安卓版来源（官网）', viewAll: '看全部', topRising: '今天涨得最快', latestTd: '拆解', tdBadge: '有拆解', storeLink: 'App Store',
     methodTitle: '估算方法', lang: 'English', langHref: 'en/', charts: '榜单', none: '暂无', count: (n) => `${n} 篇`,
   },
   en: {
@@ -54,7 +54,7 @@ export const T = {
     ads: 'Ad evidence (recorded by hand)', adsNone: 'None recorded yet.', unknown: 'To fill', unreviewed: 'Auto-extracted, not reviewed yet', reviewed: 'Reviewed by a person',
     recent: (n, d) => `${n} most recent US reviews (${d})`, lowShare: '1–2★ share', avg: 'Average', themes: 'Low-star themes',
     model: { subscription: 'Subscription', 'one-time': 'One-time', iap: 'In-app purchases', ads: 'Ads', free: 'Free', mixed: 'Mixed', unknown: 'Unknown' },
-    viewAll: 'View all', topRising: 'Rising fastest today', latestTd: 'Teardowns', tdBadge: 'Teardown', storeLink: 'App Store',
+    getApp: 'Get on the App Store', gpSource: 'Android version listed on the official site', viewAll: 'View all', topRising: 'Rising fastest today', latestTd: 'Teardowns', tdBadge: 'Teardown', storeLink: 'App Store',
     methodTitle: 'How we estimate', lang: '中文', langHref: '../', charts: 'Charts', none: 'None', count: (n) => `${n} teardowns`,
   },
 };
@@ -86,6 +86,7 @@ export function layout({ lang, rel, title, active, body, sample, alt, t: strings
 </div></header>
 ${sample ? `<div class="banner">${esc(t.sample)}</div>` : ''}
 <main class="wrap">
+<p class="datasrc">${esc(t.dataLabel || '')}</p>
 ${body}
 </main>
 <footer class="wrap"><p>${esc(t.estNote)} <a href="${rel}method.html">${t.nav.method}</a></p><p>Data: Apple iTunes RSS + Lookup (public). Not affiliated with Apple.</p></footer>
@@ -99,9 +100,14 @@ const icon = (src, size = 40) => (src ? `<img class="icon" src="${esc(src)}" alt
 const changeCell = (a, t) => (a.isNew ? `<span class="chg new">${t.new}</span>` : a.change > 0 ? `<span class="chg up">▲${a.change}</span>` : a.change < 0 ? `<span class="chg down">▼${-a.change}</span>` : '<span class="chg">–</span>');
 const estTag = (t) => `<span class="tag est">${t.est}</span>`;
 
-function appCell(a, { tdIds, rel, t }) {
+const AS_ICON = '<svg viewBox="0 0 16 16" width="12" height="12" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"><circle cx="8" cy="8" r="7.2"/><path d="M5.3 11.6 8.9 5.2M10.7 11.6 7.1 5.2M4.4 9.4h7.2"/></svg>';
+/** Small App Store link for table rows and cards. */
+const asLink = (id, ctx) => `<a class="aslink" href="${esc(appStoreUrl(id, ctx.country))}" rel="noopener" title="App Store" aria-label="App Store">${AS_ICON}<span>App Store</span></a>`;
+
+function appCell(a, ctx) {
+  const { tdIds, rel, t } = ctx;
   const td = tdIds.has(a.id) ? ` <a class="tag built" href="${rel}teardowns/${a.id}.html">${t.tdBadge}</a>` : '';
-  return `<div class="appcell">${icon(a.icon)}<div><a href="${esc(a.url)}" rel="noopener">${esc(a.name)}</a>${td}<small>${esc(a.artist || '')}${a.genre ? ` · ${esc(a.genre)}` : ''}</small></div></div>`;
+  return `<div class="appcell">${icon(a.icon)}<div><a href="${esc(appStoreUrl(a.id, ctx.country))}" rel="noopener">${esc(a.name)}</a>${td}<small>${esc(a.artist || '')}${a.genre ? ` · ${esc(a.genre)}` : ''} ${asLink(a.id, ctx)}</small></div></div>`;
 }
 
 function chartTable(view, ctx) {
@@ -176,7 +182,7 @@ ${rs.lowQuotes.length ? `<p><b>${t.quotes}</b>: ${rs.lowQuotes.map((q) => `“${
   const comps = v.competitors?.length ? `<ul>${v.competitors.map((c) => `<li>${c.id ? `<a href="https://apps.apple.com/app/id${esc(c.id)}">${esc(c.name)}</a>` : esc(c.name)}</li>`).join('')}</ul>` : `<p class="muted">${t.unknown}</p>`;
   const sources = `<ul class="sources">${v.sources.map((s) => `<li>${s.url ? `<a href="${esc(s.url)}" rel="noopener">${esc(s.label)}</a>` : esc(s.label)} · ${esc(s.date)}</li>`).join('')}${rs?.count ? `<li>App Store customer reviews RSS · ${day(rs.fetchedAt)}</li>` : ''}</ul>`;
   return `<p class="crumbs"><a href="index.html">${t.tdTitle}</a></p>
-<div class="tdhead">${icon(v.live?.icon, 72)}<div><h1>${esc(v.name)}</h1><p class="meta">${esc(v.publisher || '')}${v.category ? ` · ${esc(v.category)}` : ''} · <a href="${esc(v.url)}" rel="noopener">${t.storeLink}</a></p>${live}${est}
+<div class="tdhead">${icon(v.live?.icon, 72)}<div><div class="titlerow"><h1>${esc(v.name)}</h1><div class="getapp"><a class="btn store" href="${esc(appStoreUrl(v.id, ctx.country))}" rel="noopener">${AS_ICON}${t.getApp}</a>${v.googlePlay ? `<a class="btn play" href="${esc(googlePlayUrl(v.googlePlay.id))}" rel="noopener" title="${esc(`${t.gpSource}: ${v.googlePlay.source} (${v.googlePlay.checked})`)}">Google Play</a>` : ''}</div></div><p class="meta">${esc(v.publisher || '')}${v.category ? ` · ${esc(v.category)}` : ''}</p>${live}${est}
 <p><span class="tag ${v.reviewed ? 'ok' : 'warn'}">${v.reviewed ? t.reviewed : t.unreviewed}</span></p></div></div>
 ${v.summary ? `<p class="lead">${esc(tx(v.summary, ctx.lang))}</p>` : ''}
 ${ctx.ours ? ctx.ours.section(v, ctx) : ''}
@@ -200,7 +206,7 @@ ${reviewData}</section>
 
 function tdCard(v, ctx, rel = '') {
   const { t } = ctx;
-  return `<a class="tdcard" href="${rel}${v.id}.html" data-q="${esc(`${v.name} ${v.category || ''} ${ctx.ours ? ctx.ours.searchText(v) : ''}`.toLowerCase())}">${icon(v.live?.icon, 48)}<div><b>${esc(v.name)}</b><small>${esc(v.category || '')}${v.monetization?.model && v.monetization.model !== 'unknown' ? ` · ${t.model[v.monetization.model]}` : ''}</small>${ctx.ours ? ctx.ours.cardLine(v, ctx) : ''}</div></a>`;
+  return `<div class="tdcard" data-q="${esc(`${v.name} ${v.category || ''} ${ctx.ours ? ctx.ours.searchText(v) : ''}`.toLowerCase())}"><a class="cover" href="${rel}${v.id}.html" aria-label="${esc(v.name)}"></a>${icon(v.live?.icon, 48)}<div><b>${esc(v.name)}</b><small>${esc(v.category || '')}${v.monetization?.model && v.monetization.model !== 'unknown' ? ` · ${t.model[v.monetization.model]}` : ''}</small>${ctx.ours ? ctx.ours.cardLine(v, ctx) : ''}<small class="cardlinks">${asLink(v.id, ctx)}${v.googlePlay ? ` <a class="aslink" href="${esc(googlePlayUrl(v.googlePlay.id))}" rel="noopener">Google Play</a>` : ''}</small></div></div>`;
 }
 
 function teardownIndex(views, ctx) {
@@ -288,6 +294,11 @@ th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;verti
 .toggle{display:inline-flex;gap:6px;align-items:center;margin:6px 0 12px;font-size:14px}
 .empty{padding:28px;border:1px dashed var(--line);border-radius:12px;color:var(--muted);text-align:center}
 .tdgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:10px}.tdcard{display:flex;gap:10px;padding:12px;border:1px solid var(--line);border-radius:12px;background:var(--card);text-decoration:none}
+.datasrc{margin:14px 0 -14px;font-size:12.5px;color:var(--muted)}
+.aslink{display:inline-flex;align-items:center;gap:3px;font-size:11px;color:var(--muted);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:0 6px;margin-left:4px;vertical-align:1px;white-space:nowrap}.aslink:hover{color:var(--accent);border-color:var(--accent)}
+.titlerow{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px}.getapp{display:flex;gap:8px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:6px;font-weight:600;font-size:14px;text-decoration:none;border-radius:10px;padding:8px 14px;white-space:nowrap}.btn.store{background:#0a84ff;color:#fff}.btn.store:hover{background:#0060df;color:#fff}.btn.store svg{width:16px;height:16px}.btn.play{border:1px solid var(--line);background:var(--card);color:var(--fg)}
+.tdcard{position:relative}.tdcard .cover{position:absolute;inset:0;border-radius:12px}.tdcard .cardlinks{position:relative;margin-top:4px}.tdcard .cardlinks .aslink{margin-left:0}
 .tdcard small{display:block;color:var(--muted);font-size:12px}.tdcard .ourname{color:var(--accent)}.tdcard[hidden]{display:none}
 #td-search{width:100%;max-width:420px;font:inherit;padding:8px 12px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--fg);margin:6px 0 14px}
 .tdhead{display:flex;gap:16px;align-items:flex-start;margin-top:8px}.tdhead>div{min-width:0}.tdhead h1{margin:0 0 4px}.crumbs{margin:18px 0 0;font-size:13px;color:var(--muted)}
@@ -331,7 +342,9 @@ export function buildSite({ store, teardownDir = join(ROOT, 'teardowns'), ours =
   write('.nojekyll', '');
   for (const lang of ['zh', 'en']) {
     const base = lang === 'zh' ? '' : 'en/';
-    const t = { ...T[lang], ...(hook?.strings[lang] || {}), lang };
+    const cc = COUNTRIES[country] ? country : 'us';
+    const dataLabel = lang === 'zh' ? `数据来自${cc === 'us' ? '美区' : `${COUNTRIES[cc][1]}区`} App Store（iOS）` : `Data: ${cc === 'us' ? 'US' : COUNTRIES[cc][0]} App Store (iOS)`;
+    const t = { ...T[lang], ...(hook?.strings[lang] || {}), lang, dataLabel };
     const page = (path, title, active, body) => {
       const depth = path.split('/').length - 1;
       const rel = '../'.repeat(depth);

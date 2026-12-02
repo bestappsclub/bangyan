@@ -61,6 +61,11 @@
       "en": "No backend needed; the core features can run on device."
     }
   },
+  "googlePlay": {
+    "id": "com.w185holdings.strum",
+    "source": "https://www.strumguitarapp.com",
+    "checked": "2026-12-02"
+  },
   "ads": {
     "evidence": null,
     "checked": null
