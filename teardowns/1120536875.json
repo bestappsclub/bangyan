@@ -1,0 +1,42 @@
+{
+  "id": "1120536875",
+  "name": "App 1120536875",
+  "publisher": null,
+  "url": "https://apps.apple.com/app/id1120536875",
+  "category": null,
+  "summary": "Reference app: 贪吃蛇大作战® (App Store CN id 1120536875, Wuhan Weipai, 4.5★, about 2.09M ratings).",
+  "audience": null,
+  "replaced": "## Stack - SpriteKit with a custom renderer: the body is drawn as instanced circles (SKSpriteNode pool) or an SKShapeNode replaced by a Metal-friendly texture strip.",
+  "acquisition": [],
+  "monetization": {
+    "model": "free",
+    "prices": [],
+    "note": null
+  },
+  "reviews": {
+    "likes": [],
+    "complaints": [],
+    "quotes": []
+  },
+  "competitors": [],
+  "smallTeam": {
+    "verdict": "yes",
+    "why": {
+      "zh": "不需要后端，核心功能可以在手机本地跑。",
+      "en": "No backend needed; the core features can run on device."
+    }
+  },
+  "ads": {
+    "evidence": null,
+    "checked": null
+  },
+  "sources": [
+    {
+      "label": "App Store listing",
+      "url": "https://apps.apple.com/app/id1120536875",
+      "date": "2026-11-18"
+    }
+  ],
+  "reviewed": false,
+  "updated": "2026-12-02"
+}

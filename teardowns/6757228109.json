@@ -1,0 +1,59 @@
+{
+  "id": "6757228109",
+  "name": "DayCity: Weather Clock Widget",
+  "publisher": "Orude Inc.",
+  "url": "https://apps.apple.com/us/app/daycity-weather-clock-widget/id6757228109",
+  "category": "Travel",
+  "summary": "The World in Your Hand.",
+  "audience": null,
+  "replaced": null,
+  "acquisition": [],
+  "monetization": {
+    "model": "mixed",
+    "prices": [
+      {
+        "product": "price",
+        "price": "$9.99"
+      },
+      {
+        "product": "price",
+        "price": "$1.99"
+      },
+      {
+        "product": "price",
+        "price": "$19.99"
+      }
+    ],
+    "note": null
+  },
+  "reviews": {
+    "likes": [],
+    "complaints": [],
+    "quotes": [
+      "DayCity: Weather Clock Widget",
+      "craft your own",
+      "Great App – Very Pricey"
+    ]
+  },
+  "competitors": [],
+  "smallTeam": {
+    "verdict": "yes",
+    "why": {
+      "zh": "不需要后端，核心功能可以在手机本地跑。",
+      "en": "No backend needed; the core features can run on device."
+    }
+  },
+  "ads": {
+    "evidence": null,
+    "checked": null
+  },
+  "sources": [
+    {
+      "label": "App Store listing",
+      "url": "https://apps.apple.com/us/app/daycity-weather-clock-widget/id6757228109",
+      "date": "2026-11-23"
+    }
+  ],
+  "reviewed": false,
+  "updated": "2026-12-02"
+}

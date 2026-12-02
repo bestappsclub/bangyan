@@ -1,0 +1,42 @@
+{
+  "id": "6473813952",
+  "name": "StickerX - Sticker Maker",
+  "publisher": "6X Studio LLC",
+  "url": "https://apps.apple.com/us/app/stickerx-sticker-maker/id6473813952",
+  "category": "Social Networking",
+  "summary": "StickerX is your go-to tool for making fun, personal memes & stickers in seconds.",
+  "audience": null,
+  "replaced": null,
+  "acquisition": [],
+  "monetization": {
+    "model": "free",
+    "prices": [],
+    "note": null
+  },
+  "reviews": {
+    "likes": [],
+    "complaints": [],
+    "quotes": []
+  },
+  "competitors": [],
+  "smallTeam": {
+    "verdict": "yes",
+    "why": {
+      "zh": "不需要后端，核心功能可以在手机本地跑。",
+      "en": "No backend needed; the core features can run on device."
+    }
+  },
+  "ads": {
+    "evidence": null,
+    "checked": null
+  },
+  "sources": [
+    {
+      "label": "App Store listing",
+      "url": "https://apps.apple.com/us/app/stickerx-sticker-maker/id6473813952",
+      "date": "2026-11-17"
+    }
+  ],
+  "reviewed": false,
+  "updated": "2026-12-02"
+}

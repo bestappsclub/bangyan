@@ -1,0 +1,45 @@
+{
+  "id": "6474133872",
+  "name": "Find Hidden Objects - Spot It!",
+  "publisher": "Yolo Game Studios",
+  "url": "https://apps.apple.com/us/app/find-hidden-objects-spot-it/id6474133872",
+  "category": "Games",
+  "summary": "Embark on a relaxing and enjoyable journey through hundreds of levels.",
+  "audience": "Diverse Challenges: From easy levels to challenging puzzles, there’s something for everyone.",
+  "replaced": null,
+  "acquisition": [],
+  "monetization": {
+    "model": "free",
+    "prices": [],
+    "note": null
+  },
+  "reviews": {
+    "likes": [],
+    "complaints": [],
+    "quotes": [
+      "warmer / colder",
+      "spot the difference"
+    ]
+  },
+  "competitors": [],
+  "smallTeam": {
+    "verdict": "yes",
+    "why": {
+      "zh": "不需要后端。",
+      "en": "No backend needed."
+    }
+  },
+  "ads": {
+    "evidence": null,
+    "checked": null
+  },
+  "sources": [
+    {
+      "label": "App Store listing",
+      "url": "https://apps.apple.com/us/app/find-hidden-objects-spot-it/id6474133872",
+      "date": "2026-11-18"
+    }
+  ],
+  "reviewed": false,
+  "updated": "2026-12-02"
+}

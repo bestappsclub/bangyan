@@ -1,0 +1,69 @@
+{
+  "id": "6748781672",
+  "name": "Rhyme - Itinerary Planner",
+  "publisher": "LOGOS STUDIO INC.",
+  "url": "https://apps.apple.com/us/app/rhyme-itinerary-planner/id6748781672",
+  "category": "Travel",
+  "summary": "Rhyme - Itinerary Planner Build Trips From Travel Reels Thousands of travel videos saved across your Instagram and TikTok… and zero time to turn them into a plan?",
+  "audience": null,
+  "replaced": null,
+  "acquisition": [
+    "It is built around \"import places from TikTok/Instagram videos → map → day-by-day itinerary\", and real-time co-planning was added in 2026-11."
+  ],
+  "monetization": {
+    "model": "mixed",
+    "prices": [
+      {
+        "product": "price",
+        "price": "$49.99"
+      },
+      {
+        "product": "per year",
+        "price": "$59.99"
+      },
+      {
+        "product": "per year",
+        "price": "$19.99"
+      },
+      {
+        "product": "per month",
+        "price": "$3.99"
+      },
+      {
+        "product": "per lifetime",
+        "price": "$39.99"
+      }
+    ],
+    "note": null
+  },
+  "reviews": {
+    "likes": [],
+    "complaints": [],
+    "quotes": [
+      "import places from TikTok/Instagram videos → map → day-by-day itinerary",
+      "charged after cancelation",
+      "trial doesn't show under Apple subscriptions"
+    ]
+  },
+  "competitors": [],
+  "smallTeam": {
+    "verdict": "yes",
+    "why": {
+      "zh": "不需要后端，核心功能可以在手机本地跑。",
+      "en": "No backend needed; the core features can run on device."
+    }
+  },
+  "ads": {
+    "evidence": null,
+    "checked": null
+  },
+  "sources": [
+    {
+      "label": "App Store listing",
+      "url": "https://apps.apple.com/us/app/rhyme-itinerary-planner/id6748781672",
+      "date": "2026-11-23"
+    }
+  ],
+  "reviewed": false,
+  "updated": "2026-12-02"
+}

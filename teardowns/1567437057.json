@@ -1,0 +1,48 @@
+{
+  "id": "1567437057",
+  "name": "Organic Maps・Offline Maps, GPS",
+  "publisher": "Organic Maps",
+  "url": "https://apps.apple.com/us/app/organic-maps-offline-maps-gps/id1567437057",
+  "category": "Navigation",
+  "summary": "Organic Maps is a fast, detailed offline map and GPS navigation app for travel, hikes, and rides.",
+  "audience": "And if you notice something missing, you can add it to OpenStreetMap and help improve the map for everyone.",
+  "replaced": "Search, Saved, Settings and the Explore chips live in one glass card at the bottom (HomePanel), instead of chips floating over the map.",
+  "acquisition": [
+    "- AskRunner searches the offline indexes (nearest first, honest notes when it relaxes a keyword or can't check \"quiet\") or builds a 3-stop walking plan by time of day."
+  ],
+  "monetization": {
+    "model": "iap",
+    "prices": [],
+    "note": null
+  },
+  "reviews": {
+    "likes": [],
+    "complaints": [],
+    "quotes": [
+      "100% offline — including search and navigation",
+      "found myself in an interstate backup",
+      "typing an address exact … does not yield any match"
+    ]
+  },
+  "competitors": [],
+  "smallTeam": {
+    "verdict": "yes",
+    "why": {
+      "zh": "不需要后端，核心功能可以在手机本地跑。",
+      "en": "No backend needed; the core features can run on device."
+    }
+  },
+  "ads": {
+    "evidence": null,
+    "checked": null
+  },
+  "sources": [
+    {
+      "label": "App Store listing",
+      "url": "https://apps.apple.com/us/app/organic-maps-offline-maps-gps/id1567437057",
+      "date": "2026-12-02"
+    }
+  ],
+  "reviewed": false,
+  "updated": "2026-12-02"
+}

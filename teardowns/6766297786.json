@@ -1,0 +1,44 @@
+{
+  "id": "6766297786",
+  "name": "Merge Bubbles - Word Game",
+  "publisher": "Cheer Games",
+  "url": "https://apps.apple.com/us/app/merge-bubbles-word-game/id6766297786",
+  "category": "Games",
+  "summary": "Merge Bubbles is a fresh and satisfying word puzzle game combining word associations with relaxing bubble merging gameplay.",
+  "audience": null,
+  "replaced": null,
+  "acquisition": [],
+  "monetization": {
+    "model": "free",
+    "prices": [],
+    "note": null
+  },
+  "reviews": {
+    "likes": [],
+    "complaints": [],
+    "quotes": [
+      "things with keys"
+    ]
+  },
+  "competitors": [],
+  "smallTeam": {
+    "verdict": "yes",
+    "why": {
+      "zh": "不需要后端。",
+      "en": "No backend needed."
+    }
+  },
+  "ads": {
+    "evidence": null,
+    "checked": null
+  },
+  "sources": [
+    {
+      "label": "App Store listing",
+      "url": "https://apps.apple.com/us/app/merge-bubbles-word-game/id6766297786",
+      "date": "2026-11-18"
+    }
+  ],
+  "reviewed": false,
+  "updated": "2026-12-02"
+}

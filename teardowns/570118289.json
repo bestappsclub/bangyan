@@ -1,0 +1,44 @@
+{
+  "id": "570118289",
+  "name": "每日英语听力-每天更新的英语泛听资源库",
+  "publisher": "QianYan Network",
+  "url": "https://apps.apple.com/us/app/%E6%AF%8F%E6%97%A5%E8%8B%B1%E8%AF%AD%E5%90%AC%E5%8A%9B-%E6%AF%8F%E5%A4%A9%E6%9B%B4%E6%96%B0%E7%9A%84%E8%8B%B1%E8%AF%AD%E6%B3%9B%E5%90%AC%E8%B5%84%E6%BA%90%E5%BA%93/id570118289",
+  "category": "Education",
+  "summary": "「每日英语听力」为英语学习者打造的听力口语提升APP，苹果应用商店4.9分评价。软件会根据您的英语水平，每天推荐有趣的学习内容，四六级资料......你需要的，这里都有。软件支持单句精听、跟读打分等多种训练模式，从现在开始，每天坚持十分钟，在家也能提高英语。",
+  "audience": null,
+  "replaced": null,
+  "acquisition": [],
+  "monetization": {
+    "model": "free",
+    "prices": [],
+    "note": null
+  },
+  "reviews": {
+    "likes": [],
+    "complaints": [],
+    "quotes": [
+      "may be sent to Apple"
+    ]
+  },
+  "competitors": [],
+  "smallTeam": {
+    "verdict": "yes",
+    "why": {
+      "zh": "不需要后端，核心功能可以在手机本地跑。",
+      "en": "No backend needed; the core features can run on device."
+    }
+  },
+  "ads": {
+    "evidence": null,
+    "checked": null
+  },
+  "sources": [
+    {
+      "label": "App Store listing",
+      "url": "https://apps.apple.com/us/app/%E6%AF%8F%E6%97%A5%E8%8B%B1%E8%AF%AD%E5%90%AC%E5%8A%9B-%E6%AF%8F%E5%A4%A9%E6%9B%B4%E6%96%B0%E7%9A%84%E8%8B%B1%E8%AF%AD%E6%B3%9B%E5%90%AC%E8%B5%84%E6%BA%90%E5%BA%93/id570118289",
+      "date": "2026-11-18"
+    }
+  ],
+  "reviewed": false,
+  "updated": "2026-12-02"
+}

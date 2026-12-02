@@ -1,0 +1,51 @@
+{
+  "id": "1384820962",
+  "name": "Hairstyle Try On - Hair Salon",
+  "publisher": "Wuhan Net Power Technology Co., Ltd",
+  "url": "https://apps.apple.com/us/app/hairstyle-try-on-hair-salon/id1384820962",
+  "category": "Lifestyle",
+  "summary": "Hairstyle Try On - Hair salon App is a virtual hair color changer and haircut simulator.",
+  "audience": null,
+  "replaced": null,
+  "acquisition": [],
+  "monetization": {
+    "model": "mixed",
+    "prices": [
+      {
+        "product": "Glowify - AI Hairstyle Try On",
+        "price": "$6.99/week, $39.99/year, $79.99 lifetime"
+      }
+    ],
+    "note": null
+  },
+  "reviews": {
+    "likes": [],
+    "complaints": [],
+    "quotes": [
+      "Hairstyle Try On - Hair Salon",
+      "Barber Brief",
+      "it's just stickers as hair"
+    ]
+  },
+  "competitors": [],
+  "smallTeam": {
+    "verdict": "yes",
+    "why": {
+      "zh": "不需要后端，核心功能可以在手机本地跑；对手靠云端 AI，可以改成本机或让用户自带 Key。",
+      "en": "No backend needed; the core features can run on device; competitors run cloud AI, which can move on device or to bring-your-own-key."
+    }
+  },
+  "ads": {
+    "evidence": null,
+    "checked": null
+  },
+  "sources": [
+    {
+      "label": "App Store listing",
+      "url": "https://apps.apple.com/us/app/hairstyle-try-on-hair-salon/id1384820962",
+      "date": "2026-11-25"
+    }
+  ],
+  "reviewed": false,
+  "updated": "2026-12-02"
+}

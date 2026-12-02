@@ -1,0 +1,70 @@
+{
+  "id": "6758992473",
+  "name": "Country Days Tracker: Bounded",
+  "publisher": "Wasl Apps",
+  "url": "https://apps.apple.com/us/app/country-days-tracker-bounded/id6758992473",
+  "category": "Travel",
+  "summary": "Bounded automatically counts the days you spend in every country — so you always know exactly where you stand with visa limits and tax residency rules.",
+  "audience": null,
+  "replaced": null,
+  "acquisition": [],
+  "monetization": {
+    "model": "subscription",
+    "prices": [
+      {
+        "product": "price",
+        "price": "£30"
+      },
+      {
+        "product": "per year",
+        "price": "£69.99"
+      },
+      {
+        "product": "per year",
+        "price": "£70"
+      }
+    ],
+    "note": null
+  },
+  "reviews": {
+    "likes": [
+      "Schengen counter that shows when days fall out of the 180-day window.",
+      "Excluding your residence-permit country from the Schengen count.",
+      "Running UK ILR (180 in 12 months) and naturalisation (450 days) counters at the same time.",
+      "Green-card 180-day early warning."
+    ],
+    "complaints": [
+      "Photo backfill is wrong (the biggest theme by far): extra days on trips, wrong countries, \"listed everything as UK\", \"130 days in Saudi Arabia\". Causes named by users: it assumes you stay put until the next photo; photos sent by a spouse abroad create fake trips; missed trips with geotagged photos; dates off (time zone).",
+      "Paywall after setup and no visible price; £70/year; price raised mid-trial; scan results hidden behind the paywall.",
+      "No way to say \"unknown\" — \"better say unknown than use it as a metric\".",
+      "Tax year limited to calendar year (UK tax year starts 6 April).",
+      "Sailors: days at sea counted as the last country; accountant says they should be home."
+    ],
+    "quotes": [
+      "listed everything as UK",
+      "130 days in Saudi Arabia",
+      "better say unknown than use it as a metric"
+    ]
+  },
+  "competitors": [],
+  "smallTeam": {
+    "verdict": "yes",
+    "why": {
+      "zh": "不需要后端。",
+      "en": "No backend needed."
+    }
+  },
+  "ads": {
+    "evidence": null,
+    "checked": null
+  },
+  "sources": [
+    {
+      "label": "App Store listing",
+      "url": "https://apps.apple.com/us/app/country-days-tracker-bounded/id6758992473",
+      "date": "2026-11-23"
+    }
+  ],
+  "reviewed": false,
+  "updated": "2026-12-02"
+}

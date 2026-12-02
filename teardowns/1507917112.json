@@ -1,0 +1,85 @@
+{
+  "id": "1507917112",
+  "name": "Find Air - My Device Tracker",
+  "publisher": "Air Apps Systems",
+  "url": "https://apps.apple.com/us/app/find-air-my-device-tracker/id1507917112",
+  "category": "Utilities",
+  "summary": "Easily find Bluetooth devices with Find Air!",
+  "audience": null,
+  "replaced": null,
+  "acquisition": [],
+  "monetization": {
+    "model": "mixed",
+    "prices": [
+      {
+        "product": "price",
+        "price": "$9.99"
+      },
+      {
+        "product": "price",
+        "price": "$3.99"
+      },
+      {
+        "product": "price",
+        "price": "$4.99"
+      },
+      {
+        "product": "price",
+        "price": "$7.99"
+      },
+      {
+        "product": "price",
+        "price": "$19.99"
+      },
+      {
+        "product": "price",
+        "price": "$69.99"
+      },
+      {
+        "product": "per week",
+        "price": "$10"
+      },
+      {
+        "product": "per week",
+        "price": "$9.99"
+      }
+    ],
+    "note": null
+  },
+  "reviews": {
+    "likes": [],
+    "complaints": [
+      "Star split: 71 × 5★, 12 × 4★, 12 × 3★, 3 × 2★, 52 × 1★. About a third of recent reviews are 1★, even though the overall average is 4.58. Several reviewers say the high ratings come from in-app rating prompts (\"asks if you're enjoying it two seconds in\").",
+      "Paywall before any finding: \"You basically have to pay to find your headphones\", \"App doesn't do anything unless u pay $10 a week\", \"can't even open the app without a pay wall\".",
+      "Weekly price: \"$9.99 a week that's ridiculous… offer a yearly\", \"No annual, no one time. WEEKLY\", \"two subscriptions each $9.99 per week… over $160\".",
+      "Can't cancel / still charged: \"canceled over 2 months ago and am still being charged weekly\", \"can't cancel sneaky subscription\".",
+      "Doesn't find the device: \"percentage remained at 0%\", \"can't find my AirPods under a blanket in the same room\", \"the further I was from it the higher the percentage went\", \"never found the lost [hearing aid] even though it was powered on\"."
+    ],
+    "quotes": [
+      "asks if you're enjoying it two seconds in",
+      "You basically have to pay to find your headphones",
+      "App doesn't do anything unless u pay $10 a week"
+    ]
+  },
+  "competitors": [],
+  "smallTeam": {
+    "verdict": "yes",
+    "why": {
+      "zh": "不需要后端，核心功能可以在手机本地跑。",
+      "en": "No backend needed; the core features can run on device."
+    }
+  },
+  "ads": {
+    "evidence": null,
+    "checked": null
+  },
+  "sources": [
+    {
+      "label": "App Store listing",
+      "url": "https://apps.apple.com/us/app/find-air-my-device-tracker/id1507917112",
+      "date": "2026-11-23"
+    }
+  ],
+  "reviewed": false,
+  "updated": "2026-12-02"
+}

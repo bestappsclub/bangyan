@@ -1,0 +1,74 @@
+{
+  "id": "6780309160",
+  "name": "Hourly Kana: Learn Japanese",
+  "publisher": "Radish Retail, LLC",
+  "url": "https://apps.apple.com/us/app/hourly-kana-learn-japanese/id6780309160",
+  "category": "Education",
+  "summary": "Learn Japanese from your Lock Screen.",
+  "audience": null,
+  "replaced": null,
+  "acquisition": [],
+  "monetization": {
+    "model": "mixed",
+    "prices": [
+      {
+        "product": "per month",
+        "price": "$7.99"
+      },
+      {
+        "product": "per year",
+        "price": "$34.99"
+      },
+      {
+        "product": "per month",
+        "price": "$8"
+      },
+      {
+        "product": "per month",
+        "price": "$2"
+      }
+    ],
+    "note": null
+  },
+  "reviews": {
+    "likes": [
+      "Learning \"passively\": glancing at the widget beats an Anki deck you stop opening.",
+      "Being asked when not to be notified (quiet hours).",
+      "Anki import, and tap-to-build kana drills for complete beginners.",
+      "Fast developer fixes."
+    ],
+    "complaints": [
+      "No free option (the most common 1-star review). Reviews say \"Unusable without paying\", \"Needs a lite version\", \"$8/month just to show me random words\", \"worth about $2 a month\", and \"a free trial that needs a card isn't free\".",
+      "The widget and the app showing different words. The 4.1.2 notes say they fixed this (\"your widget and notifications now always show the same word as the app\").",
+      "Cards that can't be retired: \"let me remove cards forever… prompted for あ 20 times a day\".",
+      "Beginners get whole words too early: \"start with daily hiragana, vowels first, then rows\".",
+      "Hourly changes are distracting: \"an option to learn a day's worth in one go?\""
+    ],
+    "quotes": [
+      "Unusable without paying",
+      "Needs a lite version",
+      "$8/month just to show me random words"
+    ]
+  },
+  "competitors": [],
+  "smallTeam": {
+    "verdict": "yes",
+    "why": {
+      "zh": "不需要后端，核心功能可以在手机本地跑。",
+      "en": "No backend needed; the core features can run on device."
+    }
+  },
+  "ads": {
+    "evidence": null,
+    "checked": null
+  },
+  "sources": [
+    {
+      "label": "App Store listing",
+      "url": "https://apps.apple.com/us/app/hourly-kana-learn-japanese/id6780309160",
+      "date": "2026-11-23"
+    }
+  ],
+  "reviewed": false,
+  "updated": "2026-12-02"
+}

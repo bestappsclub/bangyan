@@ -1,0 +1,50 @@
+{
+  "id": "1481469888",
+  "name": "Reports+ Unfollowers Follower",
+  "publisher": "Deep Vision Labs",
+  "url": "https://apps.apple.com/us/app/reports-unfollowers-follower/id1481469888",
+  "category": "Social Networking",
+  "summary": "Get the most accurate and powerful Instagram analytics tool now!",
+  "audience": null,
+  "replaced": null,
+  "acquisition": [
+    "The one rule that shaped everything: never ask for an Instagram login and never scrape Instagram.",
+    "- It works by logging the user into Instagram inside the app (a web view) and reading the private API with the session.",
+    "- App Review angle: 5.1.1 (data collection), 5.2.3 (apps that access third-party services in ways the service does not permit) and Instagram's own terms make the login approach fragile."
+  ],
+  "monetization": {
+    "model": "free",
+    "prices": [],
+    "note": null
+  },
+  "reviews": {
+    "likes": [],
+    "complaints": [],
+    "quotes": [
+      "Reports+ Unfollowers Follower",
+      "Download your information",
+      "keeps asking me to log in"
+    ]
+  },
+  "competitors": [],
+  "smallTeam": {
+    "verdict": "yes",
+    "why": {
+      "zh": "不需要后端。",
+      "en": "No backend needed."
+    }
+  },
+  "ads": {
+    "evidence": null,
+    "checked": null
+  },
+  "sources": [
+    {
+      "label": "App Store listing",
+      "url": "https://apps.apple.com/us/app/reports-unfollowers-follower/id1481469888",
+      "date": "2026-11-28"
+    }
+  ],
+  "reviewed": false,
+  "updated": "2026-12-02"
+}

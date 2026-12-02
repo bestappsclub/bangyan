@@ -1,0 +1,81 @@
+{
+  "id": "6756558351",
+  "name": "Scroll The Bible",
+  "publisher": "Gabriel Jacobson",
+  "url": "https://apps.apple.com/us/app/scroll-the-bible/id6756558351",
+  "category": "Book",
+  "summary": "What if your phone could pull you closer to God instead of further away?",
+  "audience": "Thanks to the creators for sharing the Word of God.\" PERFECT FOR Anyone trying to break a social media habit.",
+  "replaced": null,
+  "acquisition": [],
+  "monetization": {
+    "model": "subscription",
+    "prices": [
+      {
+        "product": "per year",
+        "price": "$39.99"
+      },
+      {
+        "product": "per month",
+        "price": "$5.99"
+      },
+      {
+        "product": "price",
+        "price": "$40"
+      },
+      {
+        "product": "per year",
+        "price": "$19.99"
+      },
+      {
+        "product": "per month",
+        "price": "$2.99"
+      },
+      {
+        "product": "price",
+        "price": "$39.99"
+      }
+    ],
+    "note": null
+  },
+  "reviews": {
+    "likes": [
+      "The idea itself: \"I was doomscrolling, now I'm scrolling the Bible.\"",
+      "Smooth, clean, one verse per screen.",
+      "Explanations in plain language."
+    ],
+    "complaints": [
+      "Paying to read Scripture. Most 1–2 star reviews: \"$40 to scroll the Bible\", \"should be free\", \"pay wall the Bible is crazy\".",
+      "Trial reminder never arrived. The paywall promises a notification 2 days before the trial ends; many say it never came and",
+      "AI study unavailable / crashes (\"features are temporarily unavailable\"), and missing words in verses.",
+      "Explanations feel one-sided theologically; original-language notes are partial.",
+      "No Family Sharing (\"$40 a person is steep\")."
+    ],
+    "quotes": [
+      "$40 to scroll the Bible",
+      "should be free",
+      "pay wall the Bible is crazy"
+    ]
+  },
+  "competitors": [],
+  "smallTeam": {
+    "verdict": "yes",
+    "why": {
+      "zh": "不需要后端，核心功能可以在手机本地跑。",
+      "en": "No backend needed; the core features can run on device."
+    }
+  },
+  "ads": {
+    "evidence": null,
+    "checked": null
+  },
+  "sources": [
+    {
+      "label": "App Store listing",
+      "url": "https://apps.apple.com/us/app/scroll-the-bible/id6756558351",
+      "date": "2026-11-23"
+    }
+  ],
+  "reviewed": false,
+  "updated": "2026-12-02"
+}

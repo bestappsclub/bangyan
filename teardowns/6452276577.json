@@ -1,0 +1,42 @@
+{
+  "id": "6452276577",
+  "name": "DockX - System Status on Dock",
+  "publisher": "6X Studio LLC",
+  "url": "https://apps.apple.com/us/app/dockx-system-status-on-dock/id6452276577",
+  "category": "Utilities",
+  "summary": "DockX is a magic app that allows you to display any content in the Dock and Menu bar, you can just sneak a peek anytime without opening any app.",
+  "audience": null,
+  "replaced": null,
+  "acquisition": [],
+  "monetization": {
+    "model": "free",
+    "prices": [],
+    "note": null
+  },
+  "reviews": {
+    "likes": [],
+    "complaints": [],
+    "quotes": []
+  },
+  "competitors": [],
+  "smallTeam": {
+    "verdict": "yes",
+    "why": {
+      "zh": "不需要后端。",
+      "en": "No backend needed."
+    }
+  },
+  "ads": {
+    "evidence": null,
+    "checked": null
+  },
+  "sources": [
+    {
+      "label": "App Store listing",
+      "url": "https://apps.apple.com/us/app/dockx-system-status-on-dock/id6452276577",
+      "date": "2026-11-19"
+    }
+  ],
+  "reviewed": false,
+  "updated": "2026-12-02"
+}

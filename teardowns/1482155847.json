@@ -1,0 +1,44 @@
+{
+  "id": "1482155847",
+  "name": "Royal Match",
+  "publisher": "Dream Games",
+  "url": "https://apps.apple.com/us/app/royal-match/id1482155847",
+  "category": "Games",
+  "summary": "King Robert needs your help to restore Royal Castle’s former glory.",
+  "audience": null,
+  "replaced": null,
+  "acquisition": [],
+  "monetization": {
+    "model": "iap",
+    "prices": [],
+    "note": null
+  },
+  "reviews": {
+    "likes": [],
+    "complaints": [],
+    "quotes": [
+      "grow your garden"
+    ]
+  },
+  "competitors": [],
+  "smallTeam": {
+    "verdict": "yes",
+    "why": {
+      "zh": "不需要后端。",
+      "en": "No backend needed."
+    }
+  },
+  "ads": {
+    "evidence": null,
+    "checked": null
+  },
+  "sources": [
+    {
+      "label": "App Store listing",
+      "url": "https://apps.apple.com/us/app/royal-match/id1482155847",
+      "date": "2026-11-18"
+    }
+  ],
+  "reviewed": false,
+  "updated": "2026-12-02"
+}

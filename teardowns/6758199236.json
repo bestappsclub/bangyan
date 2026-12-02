@@ -1,0 +1,79 @@
+{
+  "id": "6758199236",
+  "name": "Pitch Trainer - Ear Training",
+  "publisher": "Ear & Pitch Training Studios LLC",
+  "url": "https://apps.apple.com/us/app/pitch-trainer-ear-training/id6758199236",
+  "category": "Music",
+  "summary": "Pitch Trainer helps you build real ear skills: identify notes, recognize intervals, hear chord quality, follow chord progressions, and detect scales with confidence.",
+  "audience": null,
+  "replaced": null,
+  "acquisition": [],
+  "monetization": {
+    "model": "mixed",
+    "prices": [
+      {
+        "product": "price",
+        "price": "$7.99"
+      },
+      {
+        "product": "price",
+        "price": "$4.99"
+      },
+      {
+        "product": "price",
+        "price": "$2.99"
+      },
+      {
+        "product": "price",
+        "price": "$8.99"
+      },
+      {
+        "product": "price",
+        "price": "$39.99"
+      },
+      {
+        "product": "price",
+        "price": "$49.99"
+      },
+      {
+        "product": "price",
+        "price": "$59.99"
+      },
+      {
+        "product": "price",
+        "price": "$14.99"
+      }
+    ],
+    "note": null
+  },
+  "reviews": {
+    "likes": [],
+    "complaints": [],
+    "quotes": [
+      "20 minutes answering repetitive questions",
+      "5 minutes of questions before it tells you there's a trial",
+      "$5 per week … change that to per month"
+    ]
+  },
+  "competitors": [],
+  "smallTeam": {
+    "verdict": "yes",
+    "why": {
+      "zh": "不需要后端。",
+      "en": "No backend needed."
+    }
+  },
+  "ads": {
+    "evidence": null,
+    "checked": null
+  },
+  "sources": [
+    {
+      "label": "App Store listing",
+      "url": "https://apps.apple.com/us/app/pitch-trainer-ear-training/id6758199236",
+      "date": "2026-11-23"
+    }
+  ],
+  "reviewed": false,
+  "updated": "2026-12-02"
+}

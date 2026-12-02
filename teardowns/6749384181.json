@@ -1,0 +1,77 @@
+{
+  "id": "6749384181",
+  "name": "Strum - Play Guitar",
+  "publisher": "W185 Holdings",
+  "url": "https://apps.apple.com/us/app/strum-play-guitar/id6749384181",
+  "category": "Music",
+  "summary": "Transform any song into playable chords in seconds!",
+  "audience": null,
+  "replaced": null,
+  "acquisition": [],
+  "monetization": {
+    "model": "subscription",
+    "prices": [
+      {
+        "product": "price",
+        "price": "$6.99"
+      },
+      {
+        "product": "per month",
+        "price": "$9.99"
+      },
+      {
+        "product": "price",
+        "price": "$12.99"
+      },
+      {
+        "product": "price",
+        "price": "$14.99"
+      },
+      {
+        "product": "price",
+        "price": "$19.99"
+      },
+      {
+        "product": "per year",
+        "price": "$49.99"
+      },
+      {
+        "product": "price",
+        "price": "$99.99"
+      },
+      {
+        "product": "price",
+        "price": "$0.99"
+      }
+    ],
+    "note": null
+  },
+  "reviews": {
+    "likes": [],
+    "complaints": [],
+    "quotes": [
+      "Manage subscription"
+    ]
+  },
+  "competitors": [],
+  "smallTeam": {
+    "verdict": "yes",
+    "why": {
+      "zh": "不需要后端，核心功能可以在手机本地跑。",
+      "en": "No backend needed; the core features can run on device."
+    }
+  },
+  "ads": {
+    "evidence": null,
+    "checked": null
+  },
+  "sources": [
+    {
+      "label": "App Store listing",
+      "url": "https://apps.apple.com/us/app/strum-play-guitar/id6749384181",
+      "date": "2026-11-23"
+    }
+  ],
+  "reviewed": false,
+  "updated": "2026-12-02"
+}

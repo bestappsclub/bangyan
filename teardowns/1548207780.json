@@ -1,0 +1,61 @@
+{
+  "id": "1548207780",
+  "name": "Fizz: Your Authentic Community",
+  "publisher": "Fizz Social Corp.",
+  "url": "https://apps.apple.com/us/app/fizz-your-authentic-community/id1548207780",
+  "category": "News",
+  "summary": "Fizz is your go-to place to connect with the people who matter to you most.",
+  "audience": null,
+  "replaced": null,
+  "acquisition": [
+    "Keyword filter, report auto-hide, and no images in v1."
+  ],
+  "monetization": {
+    "model": "subscription",
+    "prices": [
+      {
+        "product": "per wk",
+        "price": "$9.99"
+      },
+      {
+        "product": "per mo",
+        "price": "$12.99"
+      },
+      {
+        "product": "per yr",
+        "price": "$59.99"
+      }
+    ],
+    "note": null
+  },
+  "reviews": {
+    "likes": [],
+    "complaints": [],
+    "quotes": [
+      "anonymous campus community",
+      "faster than any other medium",
+      "fixes so many things I dislike about social media"
+    ]
+  },
+  "competitors": [],
+  "smallTeam": {
+    "verdict": "maybe",
+    "why": {
+      "zh": "需要一个后端；有内容审核等运营工作。",
+      "en": "Needs a backend; it needs moderation work."
+    }
+  },
+  "ads": {
+    "evidence": null,
+    "checked": null
+  },
+  "sources": [
+    {
+      "label": "App Store listing",
+      "url": "https://apps.apple.com/us/app/fizz-your-authentic-community/id1548207780",
+      "date": "2026-11-03"
+    }
+  ],
+  "reviewed": false,
+  "updated": "2026-12-02"
+}

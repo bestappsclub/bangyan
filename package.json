@@ -1,0 +1,16 @@
+{
+  "name": "bangyan",
+  "private": true,
+  "type": "module",
+  "description": "What's worth building on the App Store: charts, rising apps, estimates and teardowns. Static site, zero dependencies.",
+  "engines": {
+    "node": ">=22.5"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "collect": "node collect.mjs",
+    "build": "node build.mjs",
+    "daily": "node daily.mjs",
+    "start": "node server.mjs"
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "id": "6478942469",
+  "name": "Life Reset: 66 Day Habit",
+  "publisher": "Savvy Tech Limited",
+  "url": "https://apps.apple.com/us/app/life-reset-66-day-habit/id6478942469",
+  "category": "Health & Fitness",
+  "summary": "Meet Life Reset — a self-improvement app that turns your real goals into daily quests, XP, and streaks.",
+  "audience": "For people who are serious about change.",
+  "replaced": null,
+  "acquisition": [],
+  "monetization": {
+    "model": "subscription",
+    "prices": [
+      {
+        "product": "price",
+        "price": "$28.99"
+      },
+      {
+        "product": "per year",
+        "price": "$60"
+      },
+      {
+        "product": "per month",
+        "price": "$3.99"
+      },
+      {
+        "product": "per year",
+        "price": "$24.99"
+      }
+    ],
+    "note": null
+  },
+  "reviews": {
+    "likes": [
+      "\"Real-life RPG\" or \"Solo Leveling IRL\": XP, levels and the hero make habits feel like a game.",
+      "Small, concrete daily tasks that don't feel overwhelming.",
+      "The 66-day frame gives an end point, and some users repeat it."
+    ],
+    "complaints": [
+      "Paywall after a 10–12 minute quiz, with no free tier and no visible trial. This is the most common 1★ theme: \"Paywalled ai scam\", \"Not free\", \"Bait\", \"Data farmers\", and \"Misleading ads\" with a threat to report to the FTC.",
+      "Billing surprises: charged during a trial, a discount not honored, hard to cancel.",
+      "Bugs that destroy progress: the streak resets (one user lost 177 days), XP drops, check buttons don't respond, tasks are pre-checked, and the app crashes right after paying.",
+      "AI slop: generated images and LLM-sounding text, and quotes from controversial public figures.",
+      "Rigid timing: the app started counting days before the user was ready, and notifications ignore night-shift schedules."
+    ],
+    "quotes": [
+      "Real-life RPG",
+      "Solo Leveling IRL",
+      "Paywalled ai scam"
+    ]
+  },
+  "competitors": [],
+  "smallTeam": {
+    "verdict": "yes",
+    "why": {
+      "zh": "不需要后端，核心功能可以在手机本地跑；对手靠云端 AI，可以改成本机或让用户自带 Key。",
+      "en": "No backend needed; the core features can run on device; competitors run cloud AI, which can move on device or to bring-your-own-key."
+    }
+  },
+  "ads": {
+    "evidence": null,
+    "checked": null
+  },
+  "sources": [
+    {
+      "label": "App Store listing",
+      "url": "https://apps.apple.com/us/app/life-reset-66-day-habit/id6478942469",
+      "date": "2026-11-23"
+    }
+  ],
+  "reviewed": false,
+  "updated": "2026-12-02"
+}

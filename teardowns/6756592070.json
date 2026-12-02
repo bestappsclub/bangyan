@@ -1,0 +1,81 @@
+{
+  "id": "6756592070",
+  "name": "Recipe Cost Calc - KitchenCost",
+  "publisher": "Daesung Park",
+  "url": "https://apps.apple.com/us/app/recipe-cost-calc-kitchencost/id6756592070",
+  "category": "Food & Drink",
+  "summary": "No spreadsheets.",
+  "audience": null,
+  "replaced": null,
+  "acquisition": [
+    "- Audience named in the copy: Instagram/Etsy home bakers, one-person shops, food trucks, caterers, small cafés."
+  ],
+  "monetization": {
+    "model": "mixed",
+    "prices": [
+      {
+        "product": "price",
+        "price": "$24.99"
+      },
+      {
+        "product": "price",
+        "price": "$99.99"
+      },
+      {
+        "product": "per month",
+        "price": "$24.99"
+      },
+      {
+        "product": "price",
+        "price": "$14.99"
+      },
+      {
+        "product": "price",
+        "price": "$2.99"
+      }
+    ],
+    "note": null
+  },
+  "reviews": {
+    "likes": [
+      "Korean and Japanese owners: \"I used to open my laptop and do it in Excel / by hand / with a calculator; now I just open my phone.\" Simple, only the features needed.",
+      "Developer responds to feedback quickly."
+    ],
+    "complaints": [
+      "3★ (KR): bought Pro for iPhone + Mac sync — \"sync says complete but nothing appears on the Mac\". Paid for a cloud feature that didn't work.",
+      "1★ (JP): \"completely unusable\" (no detail — likely onboarding or units confusion).",
+      "The price itself: $24.99/month is steep for a home baker; competitors in \"You might also like\" (Pastri, Bake Margin, Cookara, RecipeCost: Chef Calculator…) show it's a crowded category where price and clarity decide."
+    ],
+    "quotes": [
+      "I used to open my laptop and do it in Excel / by hand / with a calculator; now I just open my phone.",
+      "sync says complete but nothing appears on the Mac",
+      "completely unusable"
+    ]
+  },
+  "competitors": [
+    {
+      "name": "clarity decide",
+      "id": null
+    }
+  ],
+  "smallTeam": {
+    "verdict": "yes",
+    "why": {
+      "zh": "不需要后端，核心功能可以在手机本地跑。",
+      "en": "No backend needed; the core features can run on device."
+    }
+  },
+  "ads": {
+    "evidence": null,
+    "checked": null
+  },
+  "sources": [
+    {
+      "label": "App Store listing",
+      "url": "https://apps.apple.com/us/app/recipe-cost-calc-kitchencost/id6756592070",
+      "date": "2026-11-23"
+    }
+  ],
+  "reviewed": false,
+  "updated": "2026-12-02"
+}

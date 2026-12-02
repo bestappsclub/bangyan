@@ -1,0 +1,46 @@
+{
+  "id": "6758529311",
+  "name": "Photo Vault - Vaultaire",
+  "publisher": "Wraxle LLC",
+  "url": "https://apps.apple.com/us/app/photo-vault-vaultaire/id6758529311",
+  "category": "Photo & Video",
+  "summary": "Vaultaire is a hidden photo vault and photo locker for iPhone.",
+  "audience": "- Encrypted iCloud backup on by default for everyone; multi-device sync is Pro.",
+  "replaced": null,
+  "acquisition": [],
+  "monetization": {
+    "model": "mixed",
+    "prices": [],
+    "note": null
+  },
+  "reviews": {
+    "likes": [],
+    "complaints": [],
+    "quotes": [
+      "Photo Vault - Vaultaire",
+      "what users complain about",
+      "hide behind a passcode"
+    ]
+  },
+  "competitors": [],
+  "smallTeam": {
+    "verdict": "yes",
+    "why": {
+      "zh": "不需要后端。",
+      "en": "No backend needed."
+    }
+  },
+  "ads": {
+    "evidence": null,
+    "checked": null
+  },
+  "sources": [
+    {
+      "label": "App Store listing",
+      "url": "https://apps.apple.com/us/app/photo-vault-vaultaire/id6758529311",
+      "date": "2026-11-27"
+    }
+  ],
+  "reviewed": false,
+  "updated": "2026-12-02"
+}

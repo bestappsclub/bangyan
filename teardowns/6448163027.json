@@ -1,0 +1,46 @@
+{
+  "id": "6448163027",
+  "name": "Love8 - App for Couples",
+  "publisher": "Chongqing Daole Er Technology Co., Ltd",
+  "url": "https://apps.apple.com/us/app/love8-app-for-couples/id6448163027",
+  "category": "Utilities",
+  "summary": "Love8 — Made for Couples.",
+  "audience": null,
+  "replaced": null,
+  "acquisition": [],
+  "monetization": {
+    "model": "subscription",
+    "prices": [],
+    "note": null
+  },
+  "reviews": {
+    "likes": [],
+    "complaints": [],
+    "quotes": [
+      "/Applications/Android Studio.app/Contents/jbr/Contents/Home",
+      "10M+ couples",
+      "on the way / nearby / arrived safely"
+    ]
+  },
+  "competitors": [],
+  "smallTeam": {
+    "verdict": "yes",
+    "why": {
+      "zh": "需要一个后端。",
+      "en": "Needs a backend."
+    }
+  },
+  "ads": {
+    "evidence": null,
+    "checked": null
+  },
+  "sources": [
+    {
+      "label": "App Store listing",
+      "url": "https://apps.apple.com/us/app/love8-app-for-couples/id6448163027",
+      "date": "2026-11-12"
+    }
+  ],
+  "reviewed": false,
+  "updated": "2026-12-02"
+}

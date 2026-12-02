@@ -1,0 +1,42 @@
+{
+  "id": "367278030",
+  "name": "欧路词典",
+  "publisher": "QianYan Network",
+  "url": "https://apps.apple.com/us/app/%E6%AC%A7%E8%B7%AF%E8%AF%8D%E5%85%B8/id367278030",
+  "category": "Reference",
+  "summary": "欧路词典是英语学习者的必备参考软件。启动快，功能全，无广告，免打扰；海量扩展词库，自定义编辑；支持中文、英语、日语、法语、德语等多语种翻译。语音翻译，拍照翻译，一键获取，操作便捷。",
+  "audience": null,
+  "replaced": null,
+  "acquisition": [],
+  "monetization": {
+    "model": "free",
+    "prices": [],
+    "note": null
+  },
+  "reviews": {
+    "likes": [],
+    "complaints": [],
+    "quotes": []
+  },
+  "competitors": [],
+  "smallTeam": {
+    "verdict": "yes",
+    "why": {
+      "zh": "不需要后端，核心功能可以在手机本地跑。",
+      "en": "No backend needed; the core features can run on device."
+    }
+  },
+  "ads": {
+    "evidence": null,
+    "checked": null
+  },
+  "sources": [
+    {
+      "label": "App Store listing",
+      "url": "https://apps.apple.com/us/app/%E6%AC%A7%E8%B7%AF%E8%AF%8D%E5%85%B8/id367278030",
+      "date": "2026-11-17"
+    }
+  ],
+  "reviewed": false,
+  "updated": "2026-12-02"
+}

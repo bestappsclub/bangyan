@@ -1,0 +1,49 @@
+{
+  "id": "6781227577",
+  "name": "Ziggy: Learn ASL Sign Language",
+  "publisher": "OneDegree Labs",
+  "url": "https://apps.apple.com/us/app/ziggy-learn-asl-sign-language/id6781227577",
+  "category": "Education",
+  "summary": "Ziggy: Learn ASL Sign Language Learn American Sign Language through interactive lessons designed to help you sign confidently in everyday life.",
+  "audience": null,
+  "replaced": null,
+  "acquisition": [],
+  "monetization": {
+    "model": "subscription",
+    "prices": [
+      {
+        "product": "per year",
+        "price": "$49.99"
+      }
+    ],
+    "note": null
+  },
+  "reviews": {
+    "likes": [],
+    "complaints": [],
+    "quotes": [
+      "Report a problem with this sign"
+    ]
+  },
+  "competitors": [],
+  "smallTeam": {
+    "verdict": "yes",
+    "why": {
+      "zh": "不需要后端，核心功能可以在手机本地跑。",
+      "en": "No backend needed; the core features can run on device."
+    }
+  },
+  "ads": {
+    "evidence": null,
+    "checked": null
+  },
+  "sources": [
+    {
+      "label": "App Store listing",
+      "url": "https://apps.apple.com/us/app/ziggy-learn-asl-sign-language/id6781227577",
+      "date": "2026-11-23"
+    }
+  ],
+  "reviewed": false,
+  "updated": "2026-12-02"
+}

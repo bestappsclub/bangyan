@@ -1,0 +1,75 @@
+{
+  "id": "6754755473",
+  "name": "Reverse Audio: Sing Challenge",
+  "publisher": "VarMeta",
+  "url": "https://apps.apple.com/us/app/reverse-audio-sing-challenge/id6754755473",
+  "category": "Music",
+  "summary": "Discover the fun of reversing your world with Reverse Audio: Sing Challenge!",
+  "audience": null,
+  "replaced": null,
+  "acquisition": [],
+  "monetization": {
+    "model": "subscription",
+    "prices": [
+      {
+        "product": "price",
+        "price": "$3.99"
+      },
+      {
+        "product": "price",
+        "price": "$6.99"
+      },
+      {
+        "product": "price",
+        "price": "$9.99"
+      },
+      {
+        "product": "price",
+        "price": "$12.99"
+      },
+      {
+        "product": "price",
+        "price": "$14.99"
+      },
+      {
+        "product": "price",
+        "price": "$19.99"
+      },
+      {
+        "product": "price",
+        "price": "$49.99"
+      },
+      {
+        "product": "per week",
+        "price": "$9.99"
+      }
+    ],
+    "note": null
+  },
+  "reviews": {
+    "likes": [],
+    "complaints": [],
+    "quotes": []
+  },
+  "competitors": [],
+  "smallTeam": {
+    "verdict": "yes",
+    "why": {
+      "zh": "不需要后端。",
+      "en": "No backend needed."
+    }
+  },
+  "ads": {
+    "evidence": null,
+    "checked": null
+  },
+  "sources": [
+    {
+      "label": "App Store listing",
+      "url": "https://apps.apple.com/us/app/reverse-audio-sing-challenge/id6754755473",
+      "date": "2026-11-23"
+    }
+  ],
+  "reviewed": false,
+  "updated": "2026-12-02"
+}

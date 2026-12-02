@@ -1,0 +1,67 @@
+{
+  "id": "6748598501",
+  "name": "Compass App - Qibla finder",
+  "publisher": "CoreBit Solutions",
+  "url": "https://apps.apple.com/us/app/compass-app-qibla-finder/id6748598501",
+  "category": "Navigation",
+  "summary": "Find your direction with style.",
+  "audience": null,
+  "replaced": null,
+  "acquisition": [],
+  "monetization": {
+    "model": "subscription",
+    "prices": [
+      {
+        "product": "per week",
+        "price": "$24.98"
+      },
+      {
+        "product": "per week",
+        "price": "$15"
+      },
+      {
+        "product": "price",
+        "price": "$20"
+      },
+      {
+        "product": "per month",
+        "price": "$1.49"
+      },
+      {
+        "product": "per year",
+        "price": "$9.99"
+      }
+    ],
+    "note": null
+  },
+  "reviews": {
+    "likes": [],
+    "complaints": [],
+    "quotes": [
+      "Compass App Weekly Pro",
+      "Contains ads",
+      "No live cameras"
+    ]
+  },
+  "competitors": [],
+  "smallTeam": {
+    "verdict": "yes",
+    "why": {
+      "zh": "不需要后端，核心功能可以在手机本地跑。",
+      "en": "No backend needed; the core features can run on device."
+    }
+  },
+  "ads": {
+    "evidence": null,
+    "checked": null
+  },
+  "sources": [
+    {
+      "label": "App Store listing",
+      "url": "https://apps.apple.com/us/app/compass-app-qibla-finder/id6748598501",
+      "date": "2026-11-25"
+    }
+  ],
+  "reviewed": false,
+  "updated": "2026-12-02"
+}

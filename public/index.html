@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>榜眼 Rankeye · App Store charts</title>
+<link rel="icon" href="/icon.svg">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#/charts"><img src="/icon.svg" alt=""><span>榜眼 <b>Rankeye</b></span></a>
+  <nav id="nav">
+    <a href="#/charts" data-k="navCharts"></a>
+    <a href="#/movers" data-k="navMovers"></a>
+    <a href="#/publishers" data-k="navPublishers"></a>
+    <a href="#/watch" data-k="navWatch"></a>
+  </nav>
+  <form id="searchForm"><input id="q" type="search" autocomplete="off"></form>
+  <button id="lang" class="ghost"></button>
+</header>
+<section id="filters" class="filters">
+  <select id="country" aria-label="country"></select>
+  <div class="seg" id="chartSeg"></div>
+  <select id="genre" aria-label="category"></select>
+  <span id="stamp" class="muted"></span>
+  <a id="csv" class="ghost btn" href="#"></a>
+</section>
+<main id="view"></main>
+<footer class="foot" id="foot"></footer>
+<script src="/app.js"></script>
+</body>
+</html>

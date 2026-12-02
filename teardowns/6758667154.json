@@ -1,0 +1,67 @@
+{
+  "id": "6758667154",
+  "name": "VibeShort: AI Short Dramas",
+  "publisher": "AGILE QUADRANT MEDIA LIMITED",
+  "url": "https://apps.apple.com/us/app/vibeshort-ai-short-dramas/id6758667154",
+  "category": "Entertainment",
+  "summary": "Welcome to VibeShort!",
+  "audience": null,
+  "replaced": null,
+  "acquisition": [],
+  "monetization": {
+    "model": "subscription",
+    "prices": [
+      {
+        "product": "price",
+        "price": "$200"
+      },
+      {
+        "product": "per week",
+        "price": "$15"
+      },
+      {
+        "product": "price",
+        "price": "$24"
+      }
+    ],
+    "note": null
+  },
+  "reviews": {
+    "likes": [
+      "Fast to watch, addictive cliffhangers, \"the episode updates are fast\", good picture quality, fantasy and dark romance."
+    ],
+    "complaints": [
+      "Stories have no ending. \"Only 31 out of the 1…\", \"they all end mid storyline\", \"I paid for half a story\". This is the top complaint.",
+      "Billing they can't stop. Charged after cancelling, a web checkout outside Apple, help-page buttons that don't work, can't find the subscription.",
+      "Price and paywall rhythm. Pay after every 45-second episode; ads of about 3 minutes unlock about 90 seconds; \"only 5 free\".",
+      "Purchases lost when switching from guest to a logged-in account.",
+      "Content. Female leads are abused; \"fat\" characters mocked; the same plot over and over; flat narrator."
+    ],
+    "quotes": [
+      "Only 31 out of the 1…",
+      "they all end mid storyline",
+      "I paid for half a story"
+    ]
+  },
+  "competitors": [],
+  "smallTeam": {
+    "verdict": "yes",
+    "why": {
+      "zh": "不需要后端，核心功能可以在手机本地跑；有内容审核等运营工作。",
+      "en": "No backend needed; the core features can run on device; it needs moderation work."
+    }
+  },
+  "ads": {
+    "evidence": null,
+    "checked": null
+  },
+  "sources": [
+    {
+      "label": "App Store listing",
+      "url": "https://apps.apple.com/us/app/vibeshort-ai-short-dramas/id6758667154",
+      "date": "2026-11-23"
+    }
+  ],
+  "reviewed": false,
+  "updated": "2026-12-02"
+}

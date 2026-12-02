@@ -1,0 +1,45 @@
+{
+  "id": "1113365292",
+  "name": "Days Matter Air - Countdown",
+  "publisher": "iDaily Corp.",
+  "url": "https://apps.apple.com/us/app/days-matter-air-countdown/id1113365292",
+  "category": "Productivity",
+  "summary": "Days Matter is an app to countdown your important days, such as: How many days away from your Family’s birthday?",
+  "audience": null,
+  "replaced": null,
+  "acquisition": [],
+  "monetization": {
+    "model": "subscription",
+    "prices": [],
+    "note": null
+  },
+  "reviews": {
+    "likes": [],
+    "complaints": [],
+    "quotes": [
+      "Count the first day as day 1",
+      "days together"
+    ]
+  },
+  "competitors": [],
+  "smallTeam": {
+    "verdict": "yes",
+    "why": {
+      "zh": "不需要后端，核心功能可以在手机本地跑。",
+      "en": "No backend needed; the core features can run on device."
+    }
+  },
+  "ads": {
+    "evidence": null,
+    "checked": null
+  },
+  "sources": [
+    {
+      "label": "App Store listing",
+      "url": "https://apps.apple.com/us/app/days-matter-air-countdown/id1113365292",
+      "date": "2026-11-17"
+    }
+  ],
+  "reviewed": false,
+  "updated": "2026-12-02"
+}

@@ -1,0 +1,87 @@
+{
+  "id": "6759828348",
+  "name": "CaLoMei: Calorie Tracker",
+  "publisher": "Tin Lok Chan",
+  "url": "https://apps.apple.com/us/app/calomei-calorie-tracker/id6759828348",
+  "category": "Health & Fitness",
+  "summary": "CaLoMei uses AI to count your calories.",
+  "audience": null,
+  "replaced": null,
+  "acquisition": [],
+  "monetization": {
+    "model": "subscription",
+    "prices": [
+      {
+        "product": "price",
+        "price": "$38"
+      },
+      {
+        "product": "price",
+        "price": "$228"
+      },
+      {
+        "product": "price",
+        "price": "$328"
+      },
+      {
+        "product": "price",
+        "price": "$288"
+      },
+      {
+        "product": "per year",
+        "price": "$14.99"
+      },
+      {
+        "product": "per month",
+        "price": "$2.99"
+      },
+      {
+        "product": "price",
+        "price": "$37"
+      },
+      {
+        "product": "price",
+        "price": "$45"
+      }
+    ],
+    "note": null
+  },
+  "reviews": {
+    "likes": [
+      "\"calorie estimates for Malaysian food are quite accurate\", and it understands \"ayam kicap\", \"mee rebus\"."
+    ],
+    "complaints": [
+      "Crashes and lag (the biggest group): crashes on launch or on search, and people stuck on the splash screen after paying HK$288.",
+      "The AI does not recognise local food: sashimi, 譚仔 and 燒味飯 are judged \"healthy\", and 燻蹄 is read as 白切雞. One reviewer wrote \"唔準，誤差大到100g\".",
+      "The food list is too small: no 魚, no sweet potato or corn, and McDonald's items are missing.",
+      "People cannot delete a duplicate entry or fix a wrong scan.",
+      "They want to set their own macro target. Reminders stopped firing. People want to save leftovers or shared dishes."
+    ],
+    "quotes": [
+      "sarcastic Cantonese roast",
+      ", and 燻蹄 is read as 白切雞. One reviewer wrote",
+      "90 kg loss … very realistic"
+    ]
+  },
+  "competitors": [],
+  "smallTeam": {
+    "verdict": "yes",
+    "why": {
+      "zh": "不需要后端；对手靠云端 AI，可以改成本机或让用户自带 Key。",
+      "en": "No backend needed; competitors run cloud AI, which can move on device or to bring-your-own-key."
+    }
+  },
+  "ads": {
+    "evidence": null,
+    "checked": null
+  },
+  "sources": [
+    {
+      "label": "App Store listing",
+      "url": "https://apps.apple.com/us/app/calomei-calorie-tracker/id6759828348",
+      "date": "2026-11-23"
+    }
+  ],
+  "reviewed": false,
+  "updated": "2026-12-02"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "975017240",
+  "name": "Focus - Deep Work Timer",
+  "publisher": "Meaningful Things GmbH & Co. KG",
+  "url": "https://apps.apple.com/us/app/focus-deep-work-timer/id975017240",
+  "category": "Productivity",
+  "summary": "Do your best work.",
+  "audience": null,
+  "replaced": null,
+  "acquisition": [],
+  "monetization": {
+    "model": "free",
+    "prices": [],
+    "note": null
+  },
+  "reviews": {
+    "likes": [],
+    "complaints": [],
+    "quotes": []
+  },
+  "competitors": [],
+  "smallTeam": {
+    "verdict": "yes",
+    "why": {
+      "zh": "不需要后端。",
+      "en": "No backend needed."
+    }
+  },
+  "ads": {
+    "evidence": null,
+    "checked": null
+  },
+  "sources": [
+    {
+      "label": "App Store listing",
+      "url": "https://apps.apple.com/us/app/focus-deep-work-timer/id975017240",
+      "date": "2026-11-17"
+    }
+  ],
+  "reviewed": false,
+  "updated": "2026-12-02"
+}

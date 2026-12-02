@@ -1,0 +1,58 @@
+{
+  "id": "1584095090",
+  "name": "2Camera Dual Camera Recorder",
+  "publisher": "6X Studio LLC",
+  "url": "https://apps.apple.com/us/app/2camera-dual-camera-recorder/id1584095090",
+  "category": "Photo & Video",
+  "summary": "2Camera is a powerful dual shot recorder camera app that lets you shoot and record with front and back cameras at the same time.",
+  "audience": null,
+  "replaced": null,
+  "acquisition": [],
+  "monetization": {
+    "model": "mixed",
+    "prices": [
+      {
+        "product": "per month",
+        "price": "$1.99"
+      },
+      {
+        "product": "per year",
+        "price": "$7.99"
+      },
+      {
+        "product": "per lifetime",
+        "price": "$14.99"
+      }
+    ],
+    "note": null
+  },
+  "reviews": {
+    "likes": [],
+    "complaints": [],
+    "quotes": [
+      "front + back camera at the same time",
+      "badge, and adds separate back/front files ("
+    ]
+  },
+  "competitors": [],
+  "smallTeam": {
+    "verdict": "yes",
+    "why": {
+      "zh": "不需要后端；对手靠云端 AI，可以改成本机或让用户自带 Key。",
+      "en": "No backend needed; competitors run cloud AI, which can move on device or to bring-your-own-key."
+    }
+  },
+  "ads": {
+    "evidence": null,
+    "checked": null
+  },
+  "sources": [
+    {
+      "label": "App Store listing",
+      "url": "https://apps.apple.com/us/app/2camera-dual-camera-recorder/id1584095090",
+      "date": "2026-11-18"
+    }
+  ],
+  "reviewed": false,
+  "updated": "2026-12-02"
+}

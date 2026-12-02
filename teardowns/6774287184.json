@@ -1,0 +1,70 @@
+{
+  "id": "6774287184",
+  "name": "Wheelz - Social Drive Tracker",
+  "publisher": "Vortac Labs Inc.",
+  "url": "https://apps.apple.com/us/app/wheelz-social-drive-tracker/id6774287184",
+  "category": "Navigation",
+  "summary": "Wheelz is built for people who drive a lot and want everything tracked automatically.",
+  "audience": "Wheelz is built for people who drive a lot and want everything tracked automatically.",
+  "replaced": null,
+  "acquisition": [],
+  "monetization": {
+    "model": "mixed",
+    "prices": [
+      {
+        "product": "per week",
+        "price": "$4.99"
+      },
+      {
+        "product": "per month",
+        "price": "$9.99"
+      },
+      {
+        "product": "per year",
+        "price": "$49.99"
+      }
+    ],
+    "note": null
+  },
+  "reviews": {
+    "likes": [
+      "Comparing stats with friends (\"best app for car guys\", \"like Life360 but more accurate\").",
+      "The garage, the lifetime map of everywhere they've driven, speed-coloured routes.",
+      "0–60 times (several ask for a better 0–60 measurement).",
+      "Requests: more garage slots (car + motorcycle), custom line colour, manual start button, CarPlay."
+    ],
+    "complaints": [
+      "Paywall (most common): flock/speed cameras, friends, extra garage slots and customisation are paid; \"Free version sucks\"; \"not free as advertised\"; only one free garage slot.",
+      "Privacy: phone number required \"for a GPS app\"; location \"Always\" demanded even in manual mode; can't log in without \"Always\"; terms reserve the right to sell data to insurers; friends are notified every time you start moving.",
+      "Billing: charged after trial although the reminder never arrived; charged without agreeing; referral free weeks don't unlock Pro.",
+      "Data quality: leaderboard topped by people on planes (1,800 mph); a flight counted as a drive; drives don't end after parking; no way to exclude drives in another car or as a passenger.",
+      "Nagging: notifications can't be turned off, review prompts too often."
+    ],
+    "quotes": [
+      "Free version sucks",
+      "not free as advertised",
+      "for a GPS app"
+    ]
+  },
+  "competitors": [],
+  "smallTeam": {
+    "verdict": "yes",
+    "why": {
+      "zh": "不需要后端。",
+      "en": "No backend needed."
+    }
+  },
+  "ads": {
+    "evidence": null,
+    "checked": null
+  },
+  "sources": [
+    {
+      "label": "App Store listing",
+      "url": "https://apps.apple.com/us/app/wheelz-social-drive-tracker/id6774287184",
+      "date": "2026-11-23"
+    }
+  ],
+  "reviewed": false,
+  "updated": "2026-12-02"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "1012871328",
+  "name": "得物 - 得到美好事物",
+  "publisher": "Shanghai Dewu Information Group Co., Ltd.",
+  "url": "https://apps.apple.com/us/app/%E5%BE%97%E7%89%A9-%E5%BE%97%E5%88%B0%E7%BE%8E%E5%A5%BD%E4%BA%8B%E7%89%A9/id1012871328",
+  "category": "Sports",
+  "summary": "得物App是集潮流装备、潮流商品鉴别、潮流生活社区于一体的新一代潮流网购社区。",
+  "audience": null,
+  "replaced": null,
+  "acquisition": [],
+  "monetization": {
+    "model": "unknown",
+    "prices": [],
+    "note": null
+  },
+  "reviews": {
+    "likes": [],
+    "complaints": [],
+    "quotes": [
+      "How buying works",
+      "I've shipped it"
+    ]
+  },
+  "competitors": [],
+  "smallTeam": {
+    "verdict": "maybe",
+    "why": {
+      "zh": "需要一个后端；有内容审核等运营工作。",
+      "en": "Needs a backend; it needs moderation work."
+    }
+  },
+  "ads": {
+    "evidence": null,
+    "checked": null
+  },
+  "sources": [
+    {
+      "label": "App Store listing",
+      "url": "https://apps.apple.com/us/app/%E5%BE%97%E7%89%A9-%E5%BE%97%E5%88%B0%E7%BE%8E%E5%A5%BD%E4%BA%8B%E7%89%A9/id1012871328",
+      "date": "2026-11-18"
+    }
+  ],
+  "reviewed": false,
+  "updated": "2026-12-02"
+}

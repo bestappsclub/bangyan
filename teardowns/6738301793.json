@@ -1,0 +1,42 @@
+{
+  "id": "6738301793",
+  "name": "Pear Altitude - GPS / No Ads",
+  "publisher": "6X Studio LLC",
+  "url": "https://apps.apple.com/us/app/pear-altitude-gps-no-ads/id6738301793",
+  "category": "Travel",
+  "summary": "Every Journey Deserves to Be Recorded.",
+  "audience": null,
+  "replaced": null,
+  "acquisition": [],
+  "monetization": {
+    "model": "free",
+    "prices": [],
+    "note": null
+  },
+  "reviews": {
+    "likes": [],
+    "complaints": [],
+    "quotes": []
+  },
+  "competitors": [],
+  "smallTeam": {
+    "verdict": "yes",
+    "why": {
+      "zh": "不需要后端，核心功能可以在手机本地跑。",
+      "en": "No backend needed; the core features can run on device."
+    }
+  },
+  "ads": {
+    "evidence": null,
+    "checked": null
+  },
+  "sources": [
+    {
+      "label": "App Store listing",
+      "url": "https://apps.apple.com/us/app/pear-altitude-gps-no-ads/id6738301793",
+      "date": "2026-11-17"
+    }
+  ],
+  "reviewed": false,
+  "updated": "2026-12-02"
+}

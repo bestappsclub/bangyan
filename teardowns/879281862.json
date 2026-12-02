@@ -1,0 +1,42 @@
+{
+  "id": "879281862",
+  "name": "新华大字典-词典·成语·古汉语·诗词",
+  "publisher": "Shanghai Haidi Digital Publishing Technology Co., Ltd.",
+  "url": "https://apps.apple.com/us/app/%E6%96%B0%E5%8D%8E%E5%A4%A7%E5%AD%97%E5%85%B8-%E8%AF%8D%E5%85%B8-%E6%88%90%E8%AF%AD-%E5%8F%A4%E6%B1%89%E8%AF%AD-%E8%AF%97%E8%AF%8D/id879281862",
+  "category": "Reference",
+  "summary": "内容特色 【融合13部权威字典、词典】 #《新华大字典》（第3版）是一部严格执行国家语言文字规范、全面体现国家汉字使用标准的中国出版集团公司品牌畅销图书。",
+  "audience": null,
+  "replaced": null,
+  "acquisition": [],
+  "monetization": {
+    "model": "free",
+    "prices": [],
+    "note": null
+  },
+  "reviews": {
+    "likes": [],
+    "complaints": [],
+    "quotes": []
+  },
+  "competitors": [],
+  "smallTeam": {
+    "verdict": "yes",
+    "why": {
+      "zh": "不需要后端，核心功能可以在手机本地跑。",
+      "en": "No backend needed; the core features can run on device."
+    }
+  },
+  "ads": {
+    "evidence": null,
+    "checked": null
+  },
+  "sources": [
+    {
+      "label": "App Store listing",
+      "url": "https://apps.apple.com/us/app/%E6%96%B0%E5%8D%8E%E5%A4%A7%E5%AD%97%E5%85%B8-%E8%AF%8D%E5%85%B8-%E6%88%90%E8%AF%AD-%E5%8F%A4%E6%B1%89%E8%AF%AD-%E8%AF%97%E8%AF%8D/id879281862",
+      "date": "2026-11-17"
+    }
+  ],
+  "reviewed": false,
+  "updated": "2026-12-02"
+}

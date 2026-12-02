@@ -1,0 +1,46 @@
+{
+  "id": "6470272751",
+  "name": "iDaily WORLD - FUTURE OF NEWS",
+  "publisher": "iDaily Corp.",
+  "url": "https://apps.apple.com/us/app/idaily-world-future-of-news/id6470272751",
+  "category": "Education",
+  "summary": "The iDaily World app allows you to be anywhere in the world from a first-person perspective, immersively explore the universe and galaxies in an infinite space, see rocket launches, visit art galleri…",
+  "audience": null,
+  "replaced": null,
+  "acquisition": [],
+  "monetization": {
+    "model": "free",
+    "prices": [],
+    "note": null
+  },
+  "reviews": {
+    "likes": [],
+    "complaints": [],
+    "quotes": [
+      "you are there",
+      "📍 17,765 km from you",
+      "Country in the Caribbean"
+    ]
+  },
+  "competitors": [],
+  "smallTeam": {
+    "verdict": "yes",
+    "why": {
+      "zh": "不需要后端，核心功能可以在手机本地跑。",
+      "en": "No backend needed; the core features can run on device."
+    }
+  },
+  "ads": {
+    "evidence": null,
+    "checked": null
+  },
+  "sources": [
+    {
+      "label": "App Store listing",
+      "url": "https://apps.apple.com/us/app/idaily-world-future-of-news/id6470272751",
+      "date": "2026-11-17"
+    }
+  ],
+  "reviewed": false,
+  "updated": "2026-12-02"
+}

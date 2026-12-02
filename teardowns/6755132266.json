@@ -1,0 +1,72 @@
+{
+  "id": "6755132266",
+  "name": "ATC - Live Air Traffic Radio",
+  "publisher": "Enhanced Radar",
+  "url": "https://apps.apple.com/us/app/atc-live-air-traffic-radio/id6755132266",
+  "category": "Travel",
+  "summary": "For the first time ever, you can listen and see aircraft as they are guided by air traffic controllers.",
+  "audience": null,
+  "replaced": null,
+  "acquisition": [],
+  "monetization": {
+    "model": "subscription",
+    "prices": [
+      {
+        "product": "price",
+        "price": "$70"
+      },
+      {
+        "product": "per week",
+        "price": "$6"
+      },
+      {
+        "product": "per yr",
+        "price": "$70"
+      },
+      {
+        "product": "price",
+        "price": "$9.99"
+      },
+      {
+        "product": "price",
+        "price": "$11"
+      }
+    ],
+    "note": null
+  },
+  "reviews": {
+    "likes": [],
+    "complaints": [],
+    "quotes": [
+      "Data licences",
+      "point at a plane",
+      "first and only screen is a $70/yr page"
+    ]
+  },
+  "competitors": [
+    {
+      "name": "ADS-B Exchange / adsb",
+      "id": null
+    }
+  ],
+  "smallTeam": {
+    "verdict": "yes",
+    "why": {
+      "zh": "不需要后端，核心功能可以在手机本地跑。",
+      "en": "No backend needed; the core features can run on device."
+    }
+  },
+  "ads": {
+    "evidence": null,
+    "checked": null
+  },
+  "sources": [
+    {
+      "label": "App Store listing",
+      "url": "https://apps.apple.com/us/app/atc-live-air-traffic-radio/id6755132266",
+      "date": "2026-11-23"
+    }
+  ],
+  "reviewed": false,
+  "updated": "2026-12-02"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "1500873662",
+  "name": "Eyeye: Eyesight Trainer",
+  "publisher": "6X Studio LLC",
+  "url": "https://apps.apple.com/us/app/eyeye-eyesight-trainer/id1500873662",
+  "category": "Health & Fitness",
+  "summary": "Eyeye is an eyesight trainer app powered by eye-tracking technology that helps you improve your vision and reduce eye strain.",
+  "audience": "Featured by Apple as the App of the Day on the App Store across multiple regions, this app is perfect for people who spend hours focusing on books or screens every day.",
+  "replaced": null,
+  "acquisition": [],
+  "monetization": {
+    "model": "free",
+    "prices": [],
+    "note": null
+  },
+  "reviews": {
+    "likes": [],
+    "complaints": [],
+    "quotes": []
+  },
+  "competitors": [],
+  "smallTeam": {
+    "verdict": "yes",
+    "why": {
+      "zh": "不需要后端。",
+      "en": "No backend needed."
+    }
+  },
+  "ads": {
+    "evidence": null,
+    "checked": null
+  },
+  "sources": [
+    {
+      "label": "App Store listing",
+      "url": "https://apps.apple.com/us/app/eyeye-eyesight-trainer/id1500873662",
+      "date": "2026-11-17"
+    }
+  ],
+  "reviewed": false,
+  "updated": "2026-12-02"
+}

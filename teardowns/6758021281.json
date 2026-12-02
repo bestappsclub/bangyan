@@ -1,0 +1,132 @@
+{
+  "id": "6758021281",
+  "name": "Wayk: Alarm Clock to Wake Up",
+  "publisher": "Dialed Labs Inc.",
+  "url": "https://apps.apple.com/us/app/wayk-alarm-clock-to-wake-up/id6758021281",
+  "category": "Health & Fitness",
+  "summary": {
+    "zh": "任务闹钟：响铃后必须完成一个任务（俯卧撑、拍天空、找物品、读经文）才能关掉。",
+    "en": "A mission alarm: to stop it you must finish a task (pushups, a photo of the sky, find an object, read a verse)."
+  },
+  "audience": {
+    "zh": "起不来、总按贪睡的人；想建立早起习惯、愿意被「逼」一下的年轻用户。",
+    "en": "Heavy snoozers who struggle to get up, and people who want a stricter morning routine."
+  },
+  "replaced": {
+    "zh": "系统闹钟 + 贪睡键；以及带广告的老牌任务闹钟（Alarmy）。",
+    "en": "The built-in alarm and its snooze button, and older ad-supported mission alarms like Alarmy."
+  },
+  "acquisition": [
+    {
+      "zh": "付费 UGC 短视频：2026-06-26 至 07-21 约 219 条 Meta 广告（「我关不掉闹钟」式吐槽）。",
+      "en": "Paid UGC short video: about 219 Meta ads from 2026-06-26 to 07-21 (\"I can't turn off my alarm\" rants)."
+    },
+    {
+      "zh": "一条加热的 TikTok 播放 862 万。",
+      "en": "A boosted TikTok with 8.62M views."
+    },
+    {
+      "zh": "广告停后免费榜从 #18（10-28）掉到 #99（11-16）：流量靠投放，不靠自然搜索。",
+      "en": "After the ads stopped, its free-chart rank fell from #18 (Oct 28) to #99 (Nov 16): traffic was bought, not organic."
+    }
+  ],
+  "monetization": {
+    "model": "subscription",
+    "prices": [
+      {
+        "product": "Weekly",
+        "price": "$6.99"
+      },
+      {
+        "product": "Monthly",
+        "price": "$9.99"
+      },
+      {
+        "product": "Yearly (price-tested)",
+        "price": "$19.99–$59.99"
+      }
+    ],
+    "note": {
+      "zh": "长问卷后硬付费墙：不订阅不能设闹钟。",
+      "en": "Long setup quiz, then a hard paywall: no subscription, no alarms."
+    }
+  },
+  "reviews": {
+    "likes": [
+      {
+        "zh": "真能把重度贪睡的人叫起来，铃声够响。",
+        "en": "It really gets heavy sleepers up; it is loud."
+      },
+      {
+        "zh": "找物品、读经文任务和「你真的起了吗」回访。",
+        "en": "Object-hunt and verse missions, and the \"are you actually up?\" follow-up."
+      }
+    ],
+    "complaints": [
+      {
+        "zh": "问卷做完才说要订阅。",
+        "en": "Survey first, then \"you need a subscription\"."
+      },
+      {
+        "zh": "试用到期没提醒就扣费、取消不了。",
+        "en": "Charged after a trial with no reminder; could not cancel."
+      },
+      {
+        "zh": "打开 TikTok/Instagram 把音量调小，闹钟就停了。",
+        "en": "The alarm stops if you open TikTok or Instagram and turn the volume down."
+      },
+      {
+        "zh": "除了删 App 没有办法关掉。",
+        "en": "No way to turn it off except deleting the app."
+      },
+      {
+        "zh": "任务种类想要更多。",
+        "en": "Wants more mission variety."
+      }
+    ],
+    "quotes": [
+      "subscription based alarm clock is wild man",
+      "Took my money",
+      "legitimately could not cancel the subscription"
+    ]
+  },
+  "competitors": [
+    {
+      "name": "Alarmy",
+      "id": null
+    },
+    {
+      "name": "Erly",
+      "id": null
+    },
+    {
+      "name": "PushClock",
+      "id": null
+    }
+  ],
+  "smallTeam": {
+    "verdict": "yes",
+    "why": {
+      "zh": "全部本机：AlarmKit 系统闹钟 + Vision 动作/物品识别，没有服务器成本。难点是增长靠付费短视频，不是功能。",
+      "en": "All on device: AlarmKit system alarms plus Vision for body pose and object hunts, no server cost. The hard part is growth, which came from paid short video, not features."
+    }
+  },
+  "ads": {
+    "evidence": "~219 Meta ads 2026-06-26 to 07-21 and a boosted TikTok (8.62M views), per a third-party app-estimates site (secondhand; not scraped by this site).",
+    "checked": "2026-12-02"
+  },
+  "sources": [
+    {
+      "label": "App Store listing + iTunes Lookup",
+      "url": "https://apps.apple.com/us/app/wayk-alarm-clock-to-wake-up/id6758021281",
+      "date": "2026-12-02"
+    },
+    {
+      "label": "US customer reviews RSS",
+      "url": "https://itunes.apple.com/us/rss/customerreviews/page=1/id=6758021281/sortby=mostrecent/json",
+      "date": "2026-12-02"
+    }
+  ],
+  "reviewed": true,
+  "updated": "2026-12-02"
+}

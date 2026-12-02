@@ -1,0 +1,96 @@
+{
+  "id": "6761751034",
+  "name": "DanceHit: AI Dance Generator",
+  "publisher": "SCALEUP YAZILIM HIZMETLERI",
+  "url": "https://apps.apple.com/us/app/dancehit-ai-dance-generator/id6761751034",
+  "category": "Photo & Video",
+  "summary": "Turn a photo into an AI dance video with DanceHit.",
+  "audience": null,
+  "replaced": null,
+  "acquisition": [],
+  "monetization": {
+    "model": "subscription",
+    "prices": [
+      {
+        "product": "Weekly creation subscription",
+        "price": "$14.99"
+      },
+      {
+        "product": "Weekly advanced subscription",
+        "price": "$14.99"
+      },
+      {
+        "product": "Yearly",
+        "price": "$39.99"
+      },
+      {
+        "product": "1000 / 1500 / 2000 coin packs",
+        "price": "$11.99 / $14.99 / $19.99"
+      }
+    ],
+    "note": null
+  },
+  "reviews": {
+    "likes": [
+      "it's fun, it's easy (upload, choose, create), pets dance, and the trend templates are good."
+    ],
+    "complaints": [
+      "Price. \"Too expensive\", and \"$15 a week for two 5-second videos\".",
+      "Tokens on top of the subscription. Pro isn't unlimited.",
+      "Short clips. Only 5 seconds, and renders take about 5 minutes.",
+      "One photo only. A group photo comes out as one person moving while the others nod.",
+      "Cancelling is hard. Users report surprise renewals."
+    ],
+    "quotes": [
+      "make a photo dance",
+      "Too expensive",
+      "$15 a week for two 5-second videos"
+    ]
+  },
+  "competitors": [
+    {
+      "name": "Dance AI",
+      "id": null
+    },
+    {
+      "name": "Viveo",
+      "id": null
+    },
+    {
+      "name": "Vixel",
+      "id": null
+    },
+    {
+      "name": "ReelMe",
+      "id": null
+    },
+    {
+      "name": "Recast",
+      "id": null
+    },
+    {
+      "name": "PixVerse",
+      "id": null
+    }
+  ],
+  "smallTeam": {
+    "verdict": "yes",
+    "why": {
+      "zh": "不需要后端，核心功能可以在手机本地跑；对手靠云端 AI，可以改成本机或让用户自带 Key。",
+      "en": "No backend needed; the core features can run on device; competitors run cloud AI, which can move on device or to bring-your-own-key."
+    }
+  },
+  "ads": {
+    "evidence": null,
+    "checked": null
+  },
+  "sources": [
+    {
+      "label": "App Store listing",
+      "url": "https://apps.apple.com/us/app/dancehit-ai-dance-generator/id6761751034",
+      "date": "2026-11-23"
+    }
+  ],
+  "reviewed": false,
+  "updated": "2026-12-02"
+}

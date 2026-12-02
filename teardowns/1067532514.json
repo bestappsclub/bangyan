@@ -1,0 +1,75 @@
+{
+  "id": "1067532514",
+  "name": "iCity · 我的日记",
+  "publisher": "iDaily Corp.",
+  "url": "https://apps.apple.com/us/app/icity-%E6%88%91%E7%9A%84%E6%97%A5%E8%AE%B0/id1067532514",
+  "category": "Productivity",
+  "summary": null,
+  "audience": null,
+  "replaced": "Visibility receipts instead of shadowbans.",
+  "acquisition": [
+    "Distribution came from its sister app Days Matter: one review says \"是从 Days Matter 前来下载\". The shared",
+    "Word of mouth among teens and students: reviews describe it as \"a second WeChat Moments where nobody knows me\",",
+    "I found no published user counts or revenue. 342k ratings and a top-30 free rank suggest millions of installs in"
+  ],
+  "monetization": {
+    "model": "mixed",
+    "prices": [
+      {
+        "product": "per month",
+        "price": "¥18"
+      },
+      {
+        "product": "per year",
+        "price": "¥98"
+      },
+      {
+        "product": "price",
+        "price": "$2.99"
+      },
+      {
+        "product": "price",
+        "price": "$14.99"
+      },
+      {
+        "product": "price",
+        "price": "¥18"
+      },
+      {
+        "product": "price",
+        "price": "¥108"
+      },
+      {
+        "product": "price",
+        "price": "¥68"
+      }
+    ],
+    "note": null
+  },
+  "reviews": {
+    "likes": [],
+    "complaints": [],
+    "quotes": []
+  },
+  "competitors": [],
+  "smallTeam": {
+    "verdict": "maybe",
+    "why": {
+      "zh": "需要一个后端，核心功能可以在手机本地跑；有内容审核等运营工作。",
+      "en": "Needs a backend; the core features can run on device; it needs moderation work."
+    }
+  },
+  "ads": {
+    "evidence": null,
+    "checked": null
+  },
+  "sources": [
+    {
+      "label": "App Store listing",
+      "url": "https://apps.apple.com/us/app/icity-%E6%88%91%E7%9A%84%E6%97%A5%E8%AE%B0/id1067532514",
+      "date": "2026-11-22"
+    }
+  ],
+  "reviewed": false,
+  "updated": "2026-12-02"
+}

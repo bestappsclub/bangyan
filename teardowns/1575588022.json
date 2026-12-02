@@ -1,0 +1,44 @@
+{
+  "id": "1575588022",
+  "name": "MenubarX - Floating Browser",
+  "publisher": "6X Studio LLC",
+  "url": "https://apps.apple.com/us/app/menubarx-floating-browser/id1575588022",
+  "category": "Utilities",
+  "summary": "MenubarX is a powerful menu bar browser.",
+  "audience": null,
+  "replaced": null,
+  "acquisition": [],
+  "monetization": {
+    "model": "one-time",
+    "prices": [],
+    "note": null
+  },
+  "reviews": {
+    "likes": [],
+    "complaints": [],
+    "quotes": [
+      "A Powerful Menu bar Browser"
+    ]
+  },
+  "competitors": [],
+  "smallTeam": {
+    "verdict": "yes",
+    "why": {
+      "zh": "不需要后端。",
+      "en": "No backend needed."
+    }
+  },
+  "ads": {
+    "evidence": null,
+    "checked": null
+  },
+  "sources": [
+    {
+      "label": "App Store listing",
+      "url": "https://apps.apple.com/us/app/menubarx-floating-browser/id1575588022",
+      "date": "2026-11-19"
+    }
+  ],
+  "reviewed": false,
+  "updated": "2026-12-02"
+}

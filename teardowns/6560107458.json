@@ -1,0 +1,79 @@
+{
+  "id": "6560107458",
+  "name": "Lens Scan: Identify Anything",
+  "publisher": "EvenEdge",
+  "url": "https://apps.apple.com/us/app/lens-scan-identify-anything/id6560107458",
+  "category": "Utilities",
+  "summary": null,
+  "audience": "Simple & Intuitive: Designed for everyone.",
+  "replaced": null,
+  "acquisition": [],
+  "monetization": {
+    "model": "subscription",
+    "prices": [
+      {
+        "product": "price",
+        "price": "$3.99"
+      },
+      {
+        "product": "price",
+        "price": "$29.99"
+      },
+      {
+        "product": "price",
+        "price": "$8.99"
+      },
+      {
+        "product": "price",
+        "price": "$4.99"
+      },
+      {
+        "product": "price",
+        "price": "$39.99"
+      },
+      {
+        "product": "price",
+        "price": "$0.15"
+      },
+      {
+        "product": "price",
+        "price": "$0.30"
+      },
+      {
+        "product": "price",
+        "price": "$0.60"
+      }
+    ],
+    "note": null
+  },
+  "reviews": {
+    "likes": [],
+    "complaints": [],
+    "quotes": [
+      "identify anything",
+      "AI-powered recognition",
+      "Lens AI identify anything"
+    ]
+  },
+  "competitors": [],
+  "smallTeam": {
+    "verdict": "maybe",
+    "why": {
+      "zh": "需要一个后端；对手靠云端 AI，可以改成本机或让用户自带 Key。",
+      "en": "Needs a backend; competitors run cloud AI, which can move on device or to bring-your-own-key."
+    }
+  },
+  "ads": {
+    "evidence": null,
+    "checked": null
+  },
+  "sources": [
+    {
+      "label": "App Store listing",
+      "url": "https://apps.apple.com/us/app/lens-scan-identify-anything/id6560107458",
+      "date": "2026-11-11"
+    }
+  ],
+  "reviewed": false,
+  "updated": "2026-12-02"
+}

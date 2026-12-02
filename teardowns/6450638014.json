@@ -1,0 +1,42 @@
+{
+  "id": "6450638014",
+  "name": "Desktop Calculator -Real Voice",
+  "publisher": "6X Studio LLC",
+  "url": "https://apps.apple.com/us/app/desktop-calculator-real-voice/id6450638014",
+  "category": "Utilities",
+  "summary": "A powerful calculator that allows you to calculate on home screen without opening the app, tailor-made for iOS 18/26 interactive widgets!",
+  "audience": null,
+  "replaced": null,
+  "acquisition": [],
+  "monetization": {
+    "model": "free",
+    "prices": [],
+    "note": null
+  },
+  "reviews": {
+    "likes": [],
+    "complaints": [],
+    "quotes": []
+  },
+  "competitors": [],
+  "smallTeam": {
+    "verdict": "yes",
+    "why": {
+      "zh": "不需要后端。",
+      "en": "No backend needed."
+    }
+  },
+  "ads": {
+    "evidence": null,
+    "checked": null
+  },
+  "sources": [
+    {
+      "label": "App Store listing",
+      "url": "https://apps.apple.com/us/app/desktop-calculator-real-voice/id6450638014",
+      "date": "2026-11-17"
+    }
+  ],
+  "reviewed": false,
+  "updated": "2026-12-02"
+}

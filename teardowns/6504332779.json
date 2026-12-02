@@ -1,0 +1,42 @@
+{
+  "id": "6504332779",
+  "name": "Color Block Jam",
+  "publisher": "Rollic Games",
+  "url": "https://apps.apple.com/us/app/color-block-jam/id6504332779",
+  "category": "Games",
+  "summary": "Color Block Jam: A Fun & Challenging Puzzle Adventure Get ready for an exciting block puzzle game where your creativity and logic skills are key to unlocking new levels!",
+  "audience": null,
+  "replaced": null,
+  "acquisition": [],
+  "monetization": {
+    "model": "free",
+    "prices": [],
+    "note": null
+  },
+  "reviews": {
+    "likes": [],
+    "complaints": [],
+    "quotes": []
+  },
+  "competitors": [],
+  "smallTeam": {
+    "verdict": "yes",
+    "why": {
+      "zh": "不需要后端，核心功能可以在手机本地跑。",
+      "en": "No backend needed; the core features can run on device."
+    }
+  },
+  "ads": {
+    "evidence": null,
+    "checked": null
+  },
+  "sources": [
+    {
+      "label": "App Store listing",
+      "url": "https://apps.apple.com/us/app/color-block-jam/id6504332779",
+      "date": "2026-11-18"
+    }
+  ],
+  "reviewed": false,
+  "updated": "2026-12-02"
+}

@@ -1,0 +1,46 @@
+{
+  "id": "6476615803",
+  "name": "Stocks.News－Market Alerts",
+  "publisher": "IR Agency LLC",
+  "url": "https://apps.apple.com/us/app/stocks-news-market-alerts/id6476615803",
+  "category": "News",
+  "summary": "Stocks.News – Your Trusted Source for Real-Time Market Intelligence Welcome to Stocks.News, the app designed to keep traders and investors at the forefront of the stock market.",
+  "audience": null,
+  "replaced": "This replaces the v1 shape: a Finnhub BYOK watchlist plus alerts, with one \"What happened today\" button hidden on the stock page.",
+  "acquisition": [],
+  "monetization": {
+    "model": "free",
+    "prices": [],
+    "note": null
+  },
+  "reviews": {
+    "likes": [],
+    "complaints": [],
+    "quotes": [
+      "What happened today",
+      "what is the price?",
+      "tell me what happened to my stocks and why, in a minute"
+    ]
+  },
+  "competitors": [],
+  "smallTeam": {
+    "verdict": "maybe",
+    "why": {
+      "zh": "需要一个后端，核心功能可以在手机本地跑；对手靠云端 AI，可以改成本机或让用户自带 Key。",
+      "en": "Needs a backend; the core features can run on device; competitors run cloud AI, which can move on device or to bring-your-own-key."
+    }
+  },
+  "ads": {
+    "evidence": null,
+    "checked": null
+  },
+  "sources": [
+    {
+      "label": "App Store listing",
+      "url": "https://apps.apple.com/us/app/stocks-news-market-alerts/id6476615803",
+      "date": "2026-11-29"
+    }
+  ],
+  "reviewed": false,
+  "updated": "2026-12-02"
+}

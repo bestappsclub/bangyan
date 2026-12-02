@@ -1,0 +1,70 @@
+{
+  "id": "6501647089",
+  "name": "GPS Phone Location Tracker",
+  "publisher": "REIDXSOFT YAZILIM TICARET LIMITED SIRKETI",
+  "url": "https://apps.apple.com/us/app/gps-phone-location-tracker/id6501647089",
+  "category": "Navigation",
+  "summary": "Locato is a powerful and reliable GPS phone tracker that allows you to track and locate your loved ones in real-time.",
+  "audience": null,
+  "replaced": null,
+  "acquisition": [],
+  "monetization": {
+    "model": "subscription",
+    "prices": [
+      {
+        "product": "per week",
+        "price": "$5.99"
+      },
+      {
+        "product": "per year",
+        "price": "$34.99"
+      },
+      {
+        "product": "per week",
+        "price": "$8.99"
+      },
+      {
+        "product": "per year",
+        "price": "$99.99"
+      }
+    ],
+    "note": null
+  },
+  "reviews": {
+    "likes": [],
+    "complaints": [],
+    "quotes": [
+      "by phone number"
+    ]
+  },
+  "competitors": [
+    {
+      "name": "GPS Phone Location Tracker",
+      "id": null
+    },
+    {
+      "name": "GeoShare",
+      "id": null
+    }
+  ],
+  "smallTeam": {
+    "verdict": "yes",
+    "why": {
+      "zh": "需要一个后端。",
+      "en": "Needs a backend."
+    }
+  },
+  "ads": {
+    "evidence": null,
+    "checked": null
+  },
+  "sources": [
+    {
+      "label": "App Store listing",
+      "url": "https://apps.apple.com/us/app/gps-phone-location-tracker/id6501647089",
+      "date": "2026-11-22"
+    }
+  ],
+  "reviewed": false,
+  "updated": "2026-12-02"
+}

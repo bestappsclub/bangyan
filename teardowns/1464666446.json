@@ -1,0 +1,42 @@
+{
+  "id": "1464666446",
+  "name": "MyTracks: GPS Recorder",
+  "publisher": "CHENGDU MIAOZHI TECHNOLOGY CO., LTD.",
+  "url": "https://apps.apple.com/us/app/mytracks-gps-recorder/id1464666446",
+  "category": "Navigation",
+  "summary": "MyTracks – GPS Tracker, Route Recorder & Navigation Tool MyTracks is a professional GPS tracking app designed for hiking, running, walking, cycling, trekking, and outdoor navigation.",
+  "audience": null,
+  "replaced": "It has its own name, UI and icon, and is free instead of paid.",
+  "acquisition": [],
+  "monetization": {
+    "model": "free",
+    "prices": [],
+    "note": null
+  },
+  "reviews": {
+    "likes": [],
+    "complaints": [],
+    "quotes": []
+  },
+  "competitors": [],
+  "smallTeam": {
+    "verdict": "yes",
+    "why": {
+      "zh": "不需要后端，核心功能可以在手机本地跑。",
+      "en": "No backend needed; the core features can run on device."
+    }
+  },
+  "ads": {
+    "evidence": null,
+    "checked": null
+  },
+  "sources": [
+    {
+      "label": "App Store listing",
+      "url": "https://apps.apple.com/us/app/mytracks-gps-recorder/id1464666446",
+      "date": "2026-11-17"
+    }
+  ],
+  "reviewed": false,
+  "updated": "2026-12-02"
+}

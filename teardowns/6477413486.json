@@ -1,0 +1,46 @@
+{
+  "id": "6477413486",
+  "name": "Level Devil - NOT A Troll Game",
+  "publisher": "WebVentures B.V.",
+  "url": "https://apps.apple.com/us/app/level-devil-not-a-troll-game/id6477413486",
+  "category": "Games",
+  "summary": "A nice, peaceful platformer Run, jump, reach the door, and enjoy a calm little adventure full of fair levels, friendly spikes, trustworthy platforms, and perfectly normal surprises.",
+  "audience": "Level Devil is a relaxing skill game for players who love hard platformers, impossible jumps, funny fails, and totally safe little challenges.",
+  "replaced": null,
+  "acquisition": [],
+  "monetization": {
+    "model": "free",
+    "prices": [],
+    "note": null
+  },
+  "reviews": {
+    "likes": [],
+    "complaints": [],
+    "quotes": [
+      "when the player passes x=12, drop tiles 13–15",
+      "move the door",
+      "spikes pop up"
+    ]
+  },
+  "competitors": [],
+  "smallTeam": {
+    "verdict": "yes",
+    "why": {
+      "zh": "不需要后端。",
+      "en": "No backend needed."
+    }
+  },
+  "ads": {
+    "evidence": null,
+    "checked": null
+  },
+  "sources": [
+    {
+      "label": "App Store listing",
+      "url": "https://apps.apple.com/us/app/level-devil-not-a-troll-game/id6477413486",
+      "date": "2026-11-18"
+    }
+  ],
+  "reviewed": false,
+  "updated": "2026-12-02"
+}

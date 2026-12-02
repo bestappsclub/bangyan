@@ -1,0 +1,65 @@
+{
+  "id": "6796777994",
+  "name": "HeyRua - Irish Learning App",
+  "publisher": "Beim Digital Limited",
+  "url": "https://apps.apple.com/us/app/heyrua-irish-learning-app/id6796777994",
+  "category": "Education",
+  "summary": "Learn Irish by actually speaking it.",
+  "audience": null,
+  "replaced": null,
+  "acquisition": [
+    "| | Acquisition | Reviews mention Instagram (a \"Gaeilgeoir Guides\" creator) and ads."
+  ],
+  "monetization": {
+    "model": "mixed",
+    "prices": [
+      {
+        "product": "per month",
+        "price": "$12.99"
+      },
+      {
+        "product": "per year",
+        "price": "$89.99"
+      },
+      {
+        "product": "price",
+        "price": "$119.99"
+      },
+      {
+        "product": "per month",
+        "price": "$13"
+      }
+    ],
+    "note": null
+  },
+  "reviews": {
+    "likes": [],
+    "complaints": [],
+    "quotes": [
+      "Stop learning Irish by playing games, and start speaking.",
+      "HeyRua Super",
+      "Gaeilgeoir Guides"
+    ]
+  },
+  "competitors": [],
+  "smallTeam": {
+    "verdict": "yes",
+    "why": {
+      "zh": "不需要后端，核心功能可以在手机本地跑。",
+      "en": "No backend needed; the core features can run on device."
+    }
+  },
+  "ads": {
+    "evidence": null,
+    "checked": null
+  },
+  "sources": [
+    {
+      "label": "App Store listing",
+      "url": "https://apps.apple.com/us/app/heyrua-irish-learning-app/id6796777994",
+      "date": "2026-11-23"
+    }
+  ],
+  "reviewed": false,
+  "updated": "2026-12-02"
+}

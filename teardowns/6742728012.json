@@ -1,0 +1,89 @@
+{
+  "id": "6742728012",
+  "name": "Game Maps IRL",
+  "publisher": "Retry Apps Yazılım Limited Şirketi",
+  "url": "https://apps.apple.com/us/app/game-maps-irl/id6742728012",
+  "category": "Navigation",
+  "summary": "Game Maps IRL: Experience the World Through Iconic Game Maps Transform your everyday navigation into a thrilling adventure with Game Maps IRL.",
+  "audience": null,
+  "replaced": "- Setting a single waypoint instead of a full route planner feels game-like and quick.",
+  "acquisition": [],
+  "monetization": {
+    "model": "mixed",
+    "prices": [
+      {
+        "product": "price",
+        "price": "$7.99"
+      },
+      {
+        "product": "price",
+        "price": "$9.99"
+      },
+      {
+        "product": "price",
+        "price": "$14.99"
+      },
+      {
+        "product": "price",
+        "price": "$19.99"
+      },
+      {
+        "product": "price",
+        "price": "$29.99"
+      },
+      {
+        "product": "price",
+        "price": "$39.99"
+      },
+      {
+        "product": "price",
+        "price": "$49.90"
+      },
+      {
+        "product": "price",
+        "price": "$4.99"
+      }
+    ],
+    "note": null
+  },
+  "reviews": {
+    "likes": [
+      "The art styles: \"almost the same as the game itself\", \"faithful to the original styles\", fun while driving, kids enjoy it.",
+      "Setting a single waypoint instead of a full route planner feels game-like and quick.",
+      "Themed music/voices make a commute feel like a game."
+    ],
+    "complaints": [
+      "Hard paywall, no trial, no free version. \"You can't even get directions without it asking you to pay\", \"$8 a week or $40 a year, no trial\", \"put me into debt for 4 weeks\", charged during a \"free trial\". Store prices differ from the in-app paywall prices. Users ask for a one-time purchase.",
+      "Missing basic GPS features: ETA / travel time, alternative routes, avoid tolls and highways, traffic, saved waypoints you can delete, recents, place names, speed display.",
+      "Navigation quality: position drifts, map turned sideways in landscape, no volume control, the next-turn banner disappears.",
+      "Wants: more styles (fantasy, retro 8-bit, older racers), a radar view, a fog-of-war \"uncover the map as you travel\" mode with XP/levels, option to disable 3D tilt, female voice options.",
+      "Trust: \"AI slop\", forced review before use, data resale suspicion."
+    ],
+    "quotes": [
+      "You can't even get directions without it asking you to pay",
+      "$8 a week or $40 a year, no trial",
+      "put me into debt for 4 weeks"
+    ]
+  },
+  "competitors": [],
+  "smallTeam": {
+    "verdict": "yes",
+    "why": {
+      "zh": "不需要后端，核心功能可以在手机本地跑。",
+      "en": "No backend needed; the core features can run on device."
+    }
+  },
+  "ads": {
+    "evidence": null,
+    "checked": null
+  },
+  "sources": [
+    {
+      "label": "App Store listing",
+      "url": "https://apps.apple.com/us/app/game-maps-irl/id6742728012",
+      "date": "2026-11-23"
+    }
+  ],
+  "reviewed": false,
+  "updated": "2026-12-02"
+}

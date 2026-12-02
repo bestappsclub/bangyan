@@ -1,0 +1,52 @@
+{
+  "id": "6775767149",
+  "name": "Widget Vocabulary: Learn Words",
+  "publisher": "Orbit Studios",
+  "url": "https://apps.apple.com/us/app/widget-vocabulary-learn-words/id6775767149",
+  "category": "Education",
+  "summary": "EXPAND YOUR VOCABULARY WITHOUT CHANGING YOUR ROUTINE Widget Vocabulary helps you learn new words every day directly from your Lock Screen and Home Screen.",
+  "audience": "Perfect for learners who want to speak with greater confidence.",
+  "replaced": null,
+  "acquisition": [],
+  "monetization": {
+    "model": "subscription",
+    "prices": [],
+    "note": null
+  },
+  "reviews": {
+    "likes": [],
+    "complaints": [
+      "\"Low effort, high progress\": seeing words on the Home Screen all day is the whole value.",
+      "People who stick with it open the app for a few minutes of practice too.",
+      "Hard paywall — \"can't even use this at all unless you pay\", \"you have to pay to use the widgets\", \"no free option\" (5 reviews).",
+      "Wrong definitions — \"AI slop… com licença does not literally mean 'with license'\"; \"almost every French word had an incorrect definition\".",
+      "**Can't show definition and example** together."
+    ],
+    "quotes": [
+      "Low effort, high progress",
+      "can't even use this at all unless you pay",
+      "you have to pay to use the widgets"
+    ]
+  },
+  "competitors": [],
+  "smallTeam": {
+    "verdict": "yes",
+    "why": {
+      "zh": "不需要后端。",
+      "en": "No backend needed."
+    }
+  },
+  "ads": {
+    "evidence": null,
+    "checked": null
+  },
+  "sources": [
+    {
+      "label": "App Store listing",
+      "url": "https://apps.apple.com/us/app/widget-vocabulary-learn-words/id6775767149",
+      "date": "2026-11-23"
+    }
+  ],
+  "reviewed": false,
+  "updated": "2026-12-02"
+}

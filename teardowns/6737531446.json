@@ -1,0 +1,44 @@
+{
+  "id": "6737531446",
+  "name": "ClipTone: Ringtone & Car Sound",
+  "publisher": "BUD Technologies",
+  "url": "https://apps.apple.com/us/app/cliptone-ringtone-car-sound/id6737531446",
+  "category": "Music",
+  "summary": "Turn any sound into a custom ringtone or your own CarPlay Sound with ClipTone!",
+  "audience": null,
+  "replaced": null,
+  "acquisition": [],
+  "monetization": {
+    "model": "mixed",
+    "prices": [],
+    "note": null
+  },
+  "reviews": {
+    "likes": [],
+    "complaints": [],
+    "quotes": [
+      "When CarPlay connects → Play sound"
+    ]
+  },
+  "competitors": [],
+  "smallTeam": {
+    "verdict": "yes",
+    "why": {
+      "zh": "不需要后端，核心功能可以在手机本地跑。",
+      "en": "No backend needed; the core features can run on device."
+    }
+  },
+  "ads": {
+    "evidence": null,
+    "checked": null
+  },
+  "sources": [
+    {
+      "label": "App Store listing",
+      "url": "https://apps.apple.com/us/app/cliptone-ringtone-car-sound/id6737531446",
+      "date": "2026-11-18"
+    }
+  ],
+  "reviewed": false,
+  "updated": "2026-12-02"
+}

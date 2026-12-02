@@ -1,0 +1,42 @@
+{
+  "id": "1606306441",
+  "name": "MD Vinyl Music App",
+  "publisher": "MD Studio",
+  "url": "https://apps.apple.com/us/app/md-vinyl-music-app/id1606306441",
+  "category": "Music",
+  "summary": "Rediscover the essence of music with MD Vinyl – your digital gateway to the authentic experience of vinyl records.",
+  "audience": null,
+  "replaced": null,
+  "acquisition": [],
+  "monetization": {
+    "model": "free",
+    "prices": [],
+    "note": null
+  },
+  "reviews": {
+    "likes": [],
+    "complaints": [],
+    "quotes": []
+  },
+  "competitors": [],
+  "smallTeam": {
+    "verdict": "yes",
+    "why": {
+      "zh": "不需要后端。",
+      "en": "No backend needed."
+    }
+  },
+  "ads": {
+    "evidence": null,
+    "checked": null
+  },
+  "sources": [
+    {
+      "label": "App Store listing",
+      "url": "https://apps.apple.com/us/app/md-vinyl-music-app/id1606306441",
+      "date": "2026-11-18"
+    }
+  ],
+  "reviewed": false,
+  "updated": "2026-12-02"
+}

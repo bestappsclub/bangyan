@@ -1,0 +1,44 @@
+{
+  "id": "1465731199",
+  "name": "2 Player Games : Offline Games",
+  "publisher": "Moreno Maio",
+  "url": "https://apps.apple.com/us/app/2-player-games-offline-games/id1465731199",
+  "category": "Games",
+  "summary": "If you want to play with your friend on the same device, this is the right game!",
+  "audience": null,
+  "replaced": null,
+  "acquisition": [],
+  "monetization": {
+    "model": "free",
+    "prices": [],
+    "note": null
+  },
+  "reviews": {
+    "likes": [],
+    "complaints": [],
+    "quotes": [
+      "2 Player Games"
+    ]
+  },
+  "competitors": [],
+  "smallTeam": {
+    "verdict": "yes",
+    "why": {
+      "zh": "不需要后端，核心功能可以在手机本地跑。",
+      "en": "No backend needed; the core features can run on device."
+    }
+  },
+  "ads": {
+    "evidence": null,
+    "checked": null
+  },
+  "sources": [
+    {
+      "label": "App Store listing",
+      "url": "https://apps.apple.com/us/app/2-player-games-offline-games/id1465731199",
+      "date": "2026-11-18"
+    }
+  ],
+  "reviewed": false,
+  "updated": "2026-12-02"
+}

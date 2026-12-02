@@ -1,0 +1,83 @@
+# Daily: restore history → test → collect Apple data → build the static site → X draft →
+# save history to the `data` branch → deploy dist/ to GitHub Pages.
+# History lives in one SQLite file on the orphan `data` branch, force-pushed as a single commit each run,
+# so the repo doesn't grow with every day's copy. (actions/cache is evicted after 7 idle days; this isn't.)
+name: daily
+
+on:
+  schedule:
+    - cron: '0 1 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: daily
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+
+      - name: Restore history from the data branch
+        run: |
+          if git fetch --depth=1 origin data 2>/dev/null; then
+            git show origin/data:rankeye.db > rankeye.db
+            ls -l rankeye.db
+          else
+            echo "No data branch yet: starting a new history."
+          fi
+
+      - name: Test (offline)
+        run: npm test
+
+      - name: Collect charts, rating counts and reviews
+        run: node collect.mjs
+
+      - name: Build the site
+        run: node build.mjs
+
+      - name: Draft today's X post (not posted, not published)
+        run: node daily.mjs || true
+
+      - name: Save history to the data branch
+        run: |
+          set -e
+          mkdir -p "$RUNNER_TEMP/data"
+          cp rankeye.db "$RUNNER_TEMP/data/rankeye.db"
+          cd "$RUNNER_TEMP/data"
+          git init -q -b data
+          git add rankeye.db
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -q -m "history $(date -u +%F)"
+          git push -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" data
+
+      - name: Keep drafts as a run artifact (not on the site)
+        if: hashFiles('drafts/*.md') != ''
+        uses: actions/upload-artifact@v4
+        with:
+          name: drafts
+          path: drafts/
+          retention-days: 30
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

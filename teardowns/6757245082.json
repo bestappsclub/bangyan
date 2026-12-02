@@ -1,0 +1,65 @@
+{
+  "id": "6757245082",
+  "name": "Enroad – Drive Tracker",
+  "publisher": "11X APPSTUDIO D.O.O. BEOGRAD",
+  "url": "https://apps.apple.com/us/app/enroad-drive-tracker/id6757245082",
+  "category": "Navigation",
+  "summary": "Learn everything about your driving style!",
+  "audience": null,
+  "replaced": null,
+  "acquisition": [],
+  "monetization": {
+    "model": "mixed",
+    "prices": [
+      {
+        "product": "price",
+        "price": "$6.99"
+      },
+      {
+        "product": "price",
+        "price": "$9.99"
+      },
+      {
+        "product": "price",
+        "price": "$11.99"
+      }
+    ],
+    "note": null
+  },
+  "reviews": {
+    "likes": [],
+    "complaints": [
+      "Hard paywall: \"can't use the app without paying\", \"no skip button\", \"whole app is locked\". This is the most common complaint by far, about 25 of 50 recent reviews.",
+      "Fake-feeling tricks: a \"Temu spinning wheel\" that always lands on the same discount, and leaderboards with \"20k+ users\" that people don't believe.",
+      "Lost drives: \"many trips aren't saved, the entire trip disappears\"; auto-start sometimes doesn't start, and sometimes can't be turned off.",
+      "Lost subscription and data after the rebrand; a lifetime purchase was turned into a subscription.",
+      "Bad numbers: \"average speed is higher than my top speed\"; leaderboard records set by people in aircraft."
+    ],
+    "quotes": [
+      "Learn everything about your driving style.",
+      "advanced stats",
+      "spin the wheel"
+    ]
+  },
+  "competitors": [],
+  "smallTeam": {
+    "verdict": "yes",
+    "why": {
+      "zh": "不需要后端，核心功能可以在手机本地跑。",
+      "en": "No backend needed; the core features can run on device."
+    }
+  },
+  "ads": {
+    "evidence": null,
+    "checked": null
+  },
+  "sources": [
+    {
+      "label": "App Store listing",
+      "url": "https://apps.apple.com/us/app/enroad-drive-tracker/id6757245082",
+      "date": "2026-11-23"
+    }
+  ],
+  "reviewed": false,
+  "updated": "2026-12-02"
+}

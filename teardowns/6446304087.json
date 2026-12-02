@@ -1,0 +1,47 @@
+{
+  "id": "6446304087",
+  "name": "ChatX - AI Chat Client Top",
+  "publisher": "6X Studio LLC",
+  "url": "https://apps.apple.com/us/app/chatx-ai-chat-client-top/id6446304087",
+  "category": "Utilities",
+  "summary": "ChatX is a powerful AI chat client powered by the most advanced 4o、5、5mini、o3、DeepSeek V3/R1、Claude model.",
+  "audience": null,
+  "replaced": null,
+  "acquisition": [],
+  "monetization": {
+    "model": "mixed",
+    "prices": [
+      {
+        "product": "price",
+        "price": "$4.99"
+      }
+    ],
+    "note": null
+  },
+  "reviews": {
+    "likes": [],
+    "complaints": [],
+    "quotes": []
+  },
+  "competitors": [],
+  "smallTeam": {
+    "verdict": "yes",
+    "why": {
+      "zh": "不需要后端，核心功能可以在手机本地跑；对手靠云端 AI，可以改成本机或让用户自带 Key。",
+      "en": "No backend needed; the core features can run on device; competitors run cloud AI, which can move on device or to bring-your-own-key."
+    }
+  },
+  "ads": {
+    "evidence": null,
+    "checked": null
+  },
+  "sources": [
+    {
+      "label": "App Store listing",
+      "url": "https://apps.apple.com/us/app/chatx-ai-chat-client-top/id6446304087",
+      "date": "2026-11-19"
+    }
+  ],
+  "reviewed": false,
+  "updated": "2026-12-02"
+}

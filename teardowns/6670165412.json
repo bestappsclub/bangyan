@@ -1,0 +1,42 @@
+{
+  "id": "6670165412",
+  "name": "MP3 Converter - video2mp3",
+  "publisher": "ZHN Co., Ltd.",
+  "url": "https://apps.apple.com/us/app/mp3-converter-video2mp3/id6670165412",
+  "category": "Music",
+  "summary": "MP3 Converter supports audio conversion, audio extraction, cutting & merging and other audio processing features.",
+  "audience": null,
+  "replaced": "OGG/WMA/AMR input: iOS can't decode them | To add MP3 output later, bundle LAME (LGPL; link it dynamically as a framework so it can be replaced) and feed it the same float PCM Converter.read produces.",
+  "acquisition": [],
+  "monetization": {
+    "model": "free",
+    "prices": [],
+    "note": null
+  },
+  "reviews": {
+    "likes": [],
+    "complaints": [],
+    "quotes": []
+  },
+  "competitors": [],
+  "smallTeam": {
+    "verdict": "yes",
+    "why": {
+      "zh": "不需要后端，核心功能可以在手机本地跑。",
+      "en": "No backend needed; the core features can run on device."
+    }
+  },
+  "ads": {
+    "evidence": null,
+    "checked": null
+  },
+  "sources": [
+    {
+      "label": "App Store listing",
+      "url": "https://apps.apple.com/us/app/mp3-converter-video2mp3/id6670165412",
+      "date": "2026-11-17"
+    }
+  ],
+  "reviewed": false,
+  "updated": "2026-12-02"
+}

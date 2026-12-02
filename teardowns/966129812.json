@@ -1,0 +1,49 @@
+{
+  "id": "966129812",
+  "name": "即刻App",
+  "publisher": "If Tech",
+  "url": "https://apps.apple.com/us/app/%E5%8D%B3%E5%88%BBapp/id966129812",
+  "category": "Social Networking",
+  "summary": "【海量圈子 喜好全包抄】 30W+兴趣圈子，搞笑的、穿搭的、职场的，应有尽有，满足你的每一种喜好。",
+  "audience": null,
+  "replaced": null,
+  "acquisition": [
+    "- Keyword filter (admin-managed): block rejects with a friendly message; flag holds the post for review (visible only to its author as \"审核中\").",
+    "App Store review notes for UGC (guideline 1.2): terms agreement at sign-up, report on every post and comment, block on every profile and post, 24-hour moderation, keyword filter, in-app account deletion."
+  ],
+  "monetization": {
+    "model": "iap",
+    "prices": [],
+    "note": null
+  },
+  "reviews": {
+    "likes": [],
+    "complaints": [],
+    "quotes": [
+      "time-limited",
+      "less hostile",
+      "feels like Douyin/Kuaishou"
+    ]
+  },
+  "competitors": [],
+  "smallTeam": {
+    "verdict": "maybe",
+    "why": {
+      "zh": "需要一个后端，核心功能可以在手机本地跑；有内容审核等运营工作。",
+      "en": "Needs a backend; the core features can run on device; it needs moderation work."
+    }
+  },
+  "ads": {
+    "evidence": null,
+    "checked": null
+  },
+  "sources": [
+    {
+      "label": "App Store listing",
+      "url": "https://apps.apple.com/us/app/%E5%8D%B3%E5%88%BBapp/id966129812",
+      "date": "2026-11-04"
+    }
+  ],
+  "reviewed": false,
+  "updated": "2026-12-02"
+}

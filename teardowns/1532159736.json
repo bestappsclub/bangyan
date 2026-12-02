@@ -1,0 +1,42 @@
+{
+  "id": "1532159736",
+  "name": "Never Forget+",
+  "publisher": "6X Studio LLC",
+  "url": "https://apps.apple.com/us/app/never-forget/id1532159736",
+  "category": "Productivity",
+  "summary": "The private tutor said, \"If you're late again next time, don't bother coming.\" So Lu Xun carved the character \"early\" on his desk to remind himself, and he was never late again...",
+  "audience": null,
+  "replaced": null,
+  "acquisition": [],
+  "monetization": {
+    "model": "free",
+    "prices": [],
+    "note": null
+  },
+  "reviews": {
+    "likes": [],
+    "complaints": [],
+    "quotes": []
+  },
+  "competitors": [],
+  "smallTeam": {
+    "verdict": "yes",
+    "why": {
+      "zh": "不需要后端。",
+      "en": "No backend needed."
+    }
+  },
+  "ads": {
+    "evidence": null,
+    "checked": null
+  },
+  "sources": [
+    {
+      "label": "App Store listing",
+      "url": "https://apps.apple.com/us/app/never-forget/id1532159736",
+      "date": "2026-11-17"
+    }
+  ],
+  "reviewed": false,
+  "updated": "2026-12-02"
+}

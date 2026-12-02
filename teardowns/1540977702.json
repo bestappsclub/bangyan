@@ -1,0 +1,44 @@
+{
+  "id": "1540977702",
+  "name": "HK BUS - 香港巴士",
+  "publisher": "Li Feng Kow",
+  "url": "https://apps.apple.com/us/app/hk-bus-%E9%A6%99%E6%B8%AF%E5%B7%B4%E5%A3%AB/id1540977702",
+  "category": "Navigation",
+  "summary": "HK BUS tells when your next bus ETA at any bus stop in Hong Kong using the data directly from the DATA.GOV.HK.",
+  "audience": "Targeted for everyone, HK BUS is fast, clean, and easy to use.",
+  "replaced": null,
+  "acquisition": [],
+  "monetization": {
+    "model": "subscription",
+    "prices": [],
+    "note": null
+  },
+  "reviews": {
+    "likes": [],
+    "complaints": [],
+    "quotes": [
+      "Powered by TfL Open Data"
+    ]
+  },
+  "competitors": [],
+  "smallTeam": {
+    "verdict": "yes",
+    "why": {
+      "zh": "不需要后端，核心功能可以在手机本地跑。",
+      "en": "No backend needed; the core features can run on device."
+    }
+  },
+  "ads": {
+    "evidence": null,
+    "checked": null
+  },
+  "sources": [
+    {
+      "label": "App Store listing",
+      "url": "https://apps.apple.com/us/app/hk-bus-%E9%A6%99%E6%B8%AF%E5%B7%B4%E5%A3%AB/id1540977702",
+      "date": "2026-11-17"
+    }
+  ],
+  "reviewed": false,
+  "updated": "2026-12-02"
+}
